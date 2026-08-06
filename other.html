@@ -1,0 +1,127 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Другие услуги — Реклама — BAA</title>
+    <meta
+      name="description"
+      content="Рекламные креативы BAA: баннеры для GovoriAI, DreamsFlow, AstroNumer, MyNutri, SkillsExpert."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="index.html"><span>BAA</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          Меню
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="apps.html">Сложные приложения</a></li>
+          <li><a href="services.html">Веб-сервисы</a></li>
+          <li><a href="mobile.html">Мобильные</a></li>
+          <li><a href="other.html" aria-current="page">Другие услуги</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap page-hero">
+        <p class="eyebrow reveal">04 · Каталог</p>
+        <h1 class="reveal reveal-delay-1">Другие услуги</h1>
+        <p class="reveal reveal-delay-2">
+          Рекламные баннеры и креативы для продуктов экосистемы — промо, CTR,
+          сторителлинг в одном кадре.
+        </p>
+      </div>
+
+      <section class="wrap" id="reklama">
+        <div class="section-head reveal">
+          <p class="eyebrow">Услуга</p>
+          <h2>Реклама</h2>
+          <p>
+            Рекламные ролики и 34 баннера: GovoriAI, DreamsFlow, AstroNumer,
+            MyNutri, SkillsExpert.
+          </p>
+        </div>
+
+        <div class="section-head reveal" style="margin-top: 1.5rem">
+          <p class="eyebrow">Ролики</p>
+          <h2>Примеры видео</h2>
+          <p>Короткие рекламные ролики для продуктов экосистемы.</p>
+        </div>
+
+        <div class="video-gallery reveal" aria-label="Рекламные ролики">
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/01.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 01</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/02.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 02</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/03.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 03</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/04.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 04</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/05.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 05</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/06.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 06</figcaption>
+          </figure>
+          <figure class="ad-video">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/ads/07.mp4" type="video/mp4" />
+            </video>
+            <figcaption>Ролик 07</figcaption>
+          </figure>
+        </div>
+
+        <div class="section-head reveal" style="margin-top: 2.5rem">
+          <p class="eyebrow">Баннеры</p>
+          <h2>Статичные креативы</h2>
+          <p>Фильтр по бренду.</p>
+        </div>
+
+        <div
+          class="filter-bar reveal"
+          id="ads-filters"
+          role="toolbar"
+          aria-label="Фильтр рекламы по бренду"
+        ></div>
+
+        <div class="ad-gallery" id="ads-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>BAA · реклама</span>
+        <a href="index.html">На главную →</a>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/ads-data.js"></script>
+    <script src="js/ads-render.js"></script>
+  </body>
+</html>

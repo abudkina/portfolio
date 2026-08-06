@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Веб-сервисы — BAA</title>
+    <meta
+      name="description"
+      content="Веб-сервисы BAA: AstroNumer Love, калькуляторы, DevTools, генераторы, Canvas и Web Audio."
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="brand" href="index.html"><span>BAA</span></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+          Меню
+        </button>
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="apps.html">Сложные приложения</a></li>
+          <li><a href="services.html" aria-current="page">Веб-сервисы</a></li>
+          <li><a href="mobile.html">Мобильные</a></li>
+          <li><a href="other.html">Другие услуги</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <div class="wrap page-hero">
+        <p class="eyebrow reveal">02 · Каталог</p>
+        <h1 class="reveal reveal-delay-1">Веб-сервисы</h1>
+        <p class="reveal reveal-delay-2">
+          No-backend инструменты production-уровня: B2B-калькуляторы, DevTools,
+          виральные генераторы и rich-interactive демки. Открываются сразу на
+          GitHub Pages.
+        </p>
+      </div>
+
+      <div class="wrap">
+        <div
+          class="filter-bar reveal"
+          id="service-filters"
+          role="toolbar"
+          aria-label="Фильтр по группам"
+        ></div>
+        <div id="services-root"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>BAA · веб-сервисы</span>
+        <a href="mobile.html">Мобильные →</a>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/services-data.js"></script>
+    <script src="js/services-render.js"></script>
+  </body>
+</html>
