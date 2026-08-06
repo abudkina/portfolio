@@ -69,11 +69,25 @@ if (reveals.length && "IntersectionObserver" in window) {
     return imgs.length ? imgs : [fromImg];
   }
 
+  function fitLightboxImage() {
+    const nw = imgEl.naturalWidth;
+    const nh = imgEl.naturalHeight;
+    if (!nw || !nh) return;
+    // Don't upscale past native pixels — Cursor pastes are often ~1024px
+    const maxW = Math.min(window.innerWidth * 0.96, nw);
+    const maxH = Math.min(window.innerHeight * 0.88, nh);
+    imgEl.style.maxWidth = `${maxW}px`;
+    imgEl.style.maxHeight = `${maxH}px`;
+  }
+
   function show(i) {
     index = (i + gallery.length) % gallery.length;
     const srcImg = gallery[index];
-    imgEl.src = srcImg.currentSrc || srcImg.src;
+    const full = srcImg.getAttribute("data-full");
+    imgEl.onload = fitLightboxImage;
+    imgEl.src = full || srcImg.currentSrc || srcImg.src;
     imgEl.alt = srcImg.alt || "";
+    if (imgEl.complete && imgEl.naturalWidth) fitLightboxImage();
     const fig = srcImg.closest("figure");
     const cap = fig?.querySelector("figcaption");
     capEl.textContent = cap ? cap.textContent.trim() : srcImg.alt || "";
