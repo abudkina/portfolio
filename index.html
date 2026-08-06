@@ -21,7 +21,7 @@
     <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="css/styles.css" />
   </head>
-  <body>
+  <body class="page-home">
     <header class="site-header">
       <div class="wrap nav">
         <a class="brand" href="index.html"><span>BAA</span></a>
@@ -38,81 +38,63 @@
     </header>
 
     <main>
-      <div class="hero-shell">
+      <div class="hero-shell hero-shell--home">
         <div class="hero-visual" aria-hidden="true">
           <div class="hero-plane"></div>
           <div class="hero-plane-b"></div>
           <div class="hero-plane-c"></div>
           <div class="hero-ink"></div>
         </div>
-        <section class="wrap hero">
-          <p class="hero-kicker reveal">Портфолио продуктов</p>
-          <h1 class="hero-brand reveal reveal-delay-1"><em>BAA</em></h1>
-          <p class="hero-lead reveal reveal-delay-2">
-            AI-продукты и веб-приложения с живой логикой: от репетиторов и
-            нутрициологии до астронумерологии и персональных курсов.
-          </p>
-          <div class="cta-row reveal reveal-delay-3">
-            <a class="btn btn-primary" href="apps.html">Сложные приложения</a>
-            <a class="btn btn-ghost" href="#catalog">Все разделы</a>
-          </div>
-        </section>
-      </div>
+        <div class="wrap hero-home">
+          <section class="hero">
+            <h1 class="hero-brand reveal"><em>BAA</em></h1>
+            <p class="hero-lead reveal reveal-delay-1">
+              AI-продукты и веб-приложения: выберите направление.
+            </p>
+          </section>
 
-      <section class="section" id="catalog">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">Каталог</p>
-            <h2>Четыре направления работ</h2>
-            <p>Выберите раздел — внутри кейсы с концепцией, стеком и монетизацией.</p>
-          </div>
-
-          <div class="gateway-list">
-            <a class="gateway reveal" href="apps.html">
+          <nav class="gateway-list gateway-list--home reveal reveal-delay-2" aria-label="Направления">
+            <a class="gateway" href="apps.html">
               <span class="gateway-num">01</span>
               <div>
-                <h3 class="gateway-title">Сложные приложения</h3>
+                <h2 class="gateway-title">Сложные приложения</h2>
                 <p class="gateway-desc">
-                  GovoriAI, DreamsFlow, AstroNumer, SkillsExpert, MyNutri — полные
-                  продуктовые платформы на Python и AI.
+                  GovoriAI, DreamsFlow, AstroNumer, SkillsExpert, MyNutri
                 </p>
               </div>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </a>
-            <a class="gateway reveal reveal-delay-1" href="services.html">
+            <a class="gateway" href="services.html">
               <span class="gateway-num">02</span>
               <div>
-                <h3 class="gateway-title">Веб-сервисы</h3>
+                <h2 class="gateway-title">Веб-сервисы</h2>
                 <p class="gateway-desc">
-                  30+ сервисов: AstroNumer Love, ROI-калькуляторы, DevTools, генераторы
-                  контента, Canvas и Web Audio — с демо на GitHub Pages.
+                  30+ сервисов: калькуляторы, DevTools, генераторы, Canvas
                 </p>
               </div>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </a>
-            <a class="gateway reveal reveal-delay-2" href="mobile.html">
+            <a class="gateway" href="mobile.html">
               <span class="gateway-num">03</span>
               <div>
-                <h3 class="gateway-title">Мобильные приложения</h3>
+                <h2 class="gateway-title">Мобильные</h2>
                 <p class="gateway-desc">
-                  SkillsExpert, GovoriAI, DreamsFlow, MyNutri, AstroNumer — RuStore.
+                  SkillsExpert, GovoriAI, DreamsFlow, MyNutri, AstroNumer — RuStore
                 </p>
               </div>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </a>
-            <a class="gateway reveal reveal-delay-3" href="other.html">
+            <a class="gateway" href="other.html">
               <span class="gateway-num">04</span>
               <div>
-                <h3 class="gateway-title">Другие услуги</h3>
-                <p class="gateway-desc">
-                  Реклама: 34 баннера для продуктов экосистемы.
-                </p>
+                <h2 class="gateway-title">Другие услуги</h2>
+                <p class="gateway-desc">Реклама: баннеры и ролики для экосистемы</p>
               </div>
               <span class="gateway-arrow" aria-hidden="true">→</span>
             </a>
-          </div>
+          </nav>
         </div>
-      </section>
+      </div>
     </main>
 
     <footer class="site-footer">
