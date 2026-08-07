@@ -466,6 +466,33 @@ window.SERVICES = [
           "Не «статистика чата», а готовая открытка «проблема → love story»: из сырого export — страница, которой хочется поделиться партнёру.",
       },
       {
+        title: "Правда или враньё",
+        slug: "TruthOrFalse",
+        url: "https://abudkina.github.io/TruthOrFalse/",
+        linkLabel: "TruthOrFalse ↗",
+        image: "images/services/truth-or-false.png",
+        concept:
+          "Квиз, где игрок ловит AI на галлюцинациях. В каждом раунде два коротких факта: один настоящий, один выдуманный. Выбираешь, где враньё — получаешь объяснение. Без регистрации, без API в рантайме: факты собраны с AI и проверены вручную.",
+        features: [
+          "5–10 раундов в зависимости от режима",
+          "8 категорий · 21 проверенный раунд",
+          "Объяснение после каждого выбора",
+          "Классика / марафон / блиц / daily",
+          "Статистика и серии в localStorage",
+        ],
+        stack: [
+          "HTML / JS / CSS",
+          "ES modules",
+          "localStorage",
+          "GitHub Pages / static hosting",
+          "AI только на этапе сборки фактов",
+        ],
+        money:
+          "Пока freemium-заготовка: игра бесплатна целиком. Логичный следующий шаг — паки новых раундов / daily+ без рекламы (~99 ₽) или white-label для медиа.",
+        vibe:
+          "Не «ещё один trivia», а тренировка скепсиса к AI: враньё звучит правдоподобно, а после ответа видно, как модель ошибается.",
+      },
+      {
         title: "Screenshot Beautifier Pro",
         slug: "screenshot-beautifier-pro",
         image: "images/services/screenshot-beautifier-pro.png",
