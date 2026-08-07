@@ -466,10 +466,10 @@ window.SERVICES = [
           "Не «статистика чата», а готовая открытка «проблема → love story»: из сырого export — страница, которой хочется поделиться партнёру.",
       },
       {
-        title: "Правда или враньё",
+        title: "True or False",
         slug: "TruthOrFalse",
         url: "https://abudkina.github.io/TruthOrFalse/",
-        linkLabel: "TruthOrFalse ↗",
+        linkLabel: "True or False ↗",
         image: "images/services/truth-or-false.png",
         concept:
           "Квиз, где игрок ловит AI на галлюцинациях. В каждом раунде два коротких факта: один настоящий, один выдуманный. Выбираешь, где враньё — получаешь объяснение. Без регистрации, без API в рантайме: факты собраны с AI и проверены вручную.",
