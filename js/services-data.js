@@ -1,9 +1,9 @@
 ﻿/** Каталог веб-сервисов (демо: abudkina.github.io) */
 window.SERVICES = [
   {
-    group: "b2b",
-    groupTitle: "B2B и Micro-SaaS",
-    accent: "#c4102e",
+    group: "ai",
+    groupTitle: "AI-продукты и каталоги",
+    accent: "#9f1239",
     items: [
       {
         title: "AstroNumer Love",
@@ -90,6 +90,13 @@ window.SERVICES = [
         vibe:
           "Не «советы в ленте», а связка «проблема → конкретное решение» с рейтингами и покупкой в одном потоке.",
       },
+    ],
+  },
+  {
+    group: "b2b",
+    groupTitle: "B2B и Micro-SaaS",
+    accent: "#c4102e",
+    items: [
       {
         title: "SaaS Revenue & Equity Simulator",
         slug: "saas-revenue-equity-simulator",
