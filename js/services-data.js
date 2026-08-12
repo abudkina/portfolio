@@ -312,6 +312,33 @@ window.SERVICES = [
     accent: "#a30e26",
     items: [
       {
+        title: "Размытие номеров",
+        slug: "avto-wheat",
+        url: "https://avto-wheat.vercel.app/",
+        linkLabel: "avto-wheat ↗",
+        image: "images/services/license-plate-blur.png",
+        concept:
+          "Онлайн-инструмент для автоматического размытия номерных знаков на фото (не облачный модератор). Ввод: фото или пакет снимков. Один проход — детекция номеров и маскировка на устройстве. На выходе: обработанные кадры с пикселизацией номеров + превью боксов. Без регистрации и без отправки фото на сервер.",
+        features: [
+          "Детекция и маскировка номеров в браузере",
+          "Real-time после загрузки + пакетная очередь",
+          "При сомнении — скорее размыть лишнее",
+          "Без аккаунта — drop → blur → скачать",
+          "Данные остаются на устройстве",
+        ],
+        stack: [
+          "Vite · React · TypeScript",
+          "ML in browser",
+          "Web Worker",
+          "IndexedDB",
+          "Vercel",
+        ],
+        money:
+          "Self-hosted MVP: 0 ₽ / фото на клиенте. Опциональный облачный fallback для сложных кадров — копейки на кадр. White-label / интеграция в backend платформы по запросу.",
+        vibe:
+          "Локальный пайплайн на клиенте: номера ловятся и маскируются так, чтобы глифы не читались — без облака, без pay-per-image и без утечки личных фото третьей стороне.",
+      },
+      {
         title: "CSV Visual Explorer (No-Code BI)",
         slug: "csv-visual-explorer",
         image: "images/services/csv-visual-explorer.png",
