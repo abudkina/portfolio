@@ -907,6 +907,21 @@ img {
   font-size: 0.98rem;
 }
 
+.project-features {
+  margin: 1rem 0 0;
+  padding: 0 0 0 1.1rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.project-features li {
+  margin-bottom: 0.32rem;
+}
+
+.project-features li::marker {
+  color: var(--project-accent, var(--accent));
+}
+
 .coming {
   padding: 2.5rem 0 4rem;
   max-width: 32rem;
