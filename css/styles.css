@@ -1,7 +1,7 @@
 @import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap");
 
 /* ============================================================
-   BAA — AI Product Maker · Design system "Deep Space + Neon"
+   BAA — Digital products · Design system "Deep Space + Neon"
    ============================================================ */
 :root {
   --bg: #090b14;
@@ -22,7 +22,6 @@
   --radius: 22px;
   --radius-sm: 14px;
   --pad: clamp(1.15rem, 4vw, 3.25rem);
-  --max: 1200px;
   --font-display: "Space Grotesk", "Manrope", system-ui, sans-serif;
   --font-body: "Manrope", system-ui, -apple-system, sans-serif;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
@@ -106,7 +105,7 @@ h4 {
 .wrap {
   position: relative;
   z-index: 1;
-  width: min(100% - 2 * var(--pad), var(--max));
+  width: calc(100% - 2 * var(--pad));
   margin-inline: auto;
 }
 
@@ -425,8 +424,6 @@ h4 {
 .float-card img {
   width: 100%;
   height: auto;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
   object-position: top center;
 }
 
@@ -886,8 +883,8 @@ h4 {
   color: var(--cap-accent, var(--accent));
 }
 
-/* ——— Vibe coding ——— */
-.vibe-panel {
+/* ——— Development process ——— */
+.method-panel {
   position: relative;
   border-radius: calc(var(--radius) + 6px);
   border: 1px solid var(--line);
@@ -899,27 +896,27 @@ h4 {
   overflow: hidden;
 }
 
-.vibe-panel h2 {
+.method-panel h2 {
   font-size: clamp(1.6rem, 3vw, 2.4rem);
   max-width: 34rem;
 }
 
-.vibe-panel .vibe-lead {
+.method-panel .method-lead {
   color: var(--ink-soft);
   max-width: 52rem;
 }
 
-.vibe-steps {
+.method-steps {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
   gap: 0.7rem;
   list-style: none;
   padding: 0;
   margin: 1.8rem 0 0;
-  counter-reset: vibe;
+  counter-reset: method;
 }
 
-.vibe-steps li {
+.method-steps li {
   position: relative;
   padding: 1.1rem 0.95rem 1rem;
   border-radius: var(--radius-sm);
@@ -927,7 +924,7 @@ h4 {
   background: rgba(9, 11, 20, 0.55);
 }
 
-.vibe-steps .vibe-num {
+.method-steps .method-num {
   display: block;
   font-family: var(--font-display);
   font-size: 0.72rem;
@@ -937,12 +934,12 @@ h4 {
   margin-bottom: 0.45rem;
 }
 
-.vibe-steps h3 {
+.method-steps h3 {
   font-size: 0.95rem;
   margin: 0 0 0.3rem;
 }
 
-.vibe-steps p {
+.method-steps p {
   margin: 0;
   font-size: 0.8rem;
   color: var(--muted);
@@ -1704,12 +1701,12 @@ h4 {
 /* ——— Shot gallery ——— */
 .shot-gallery {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 0.8rem;
 }
 
 .shot-gallery--mobile {
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .shot-gallery--mobile .shot img {
@@ -1733,8 +1730,8 @@ h4 {
 }
 
 .shot img {
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
   object-position: top center;
   cursor: zoom-in;
 }
@@ -1905,8 +1902,8 @@ h4 {
 }
 
 .svc-shot img {
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
   cursor: zoom-in;
 }
 
@@ -2118,7 +2115,7 @@ body.lightbox-open {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .vibe-steps {
+  .method-steps {
     grid-template-columns: repeat(3, 1fr);
   }
 
@@ -2212,7 +2209,7 @@ body.lightbox-open {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .vibe-steps {
+  .method-steps {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -2248,4 +2245,3 @@ body.lightbox-open {
     transform: none;
   }
 }
-

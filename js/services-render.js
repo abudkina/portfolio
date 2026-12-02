@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
   const root = document.getElementById("services-root");
   const filters = document.getElementById("service-filters");
   if (!root || !window.SERVICES) return;
@@ -60,8 +60,8 @@
       <p class="project-concept">${item.concept}</p>
       <ul class="svc-features">${feats}</ul>
       <div class="feature-callout">
-        <strong>Вайб-фишка</strong>
-        <p>${item.vibe}</p>
+        <strong>Ключевая особенность</strong>
+        <p>${item.feature}</p>
       </div>
     </div>
     <div class="facts">
