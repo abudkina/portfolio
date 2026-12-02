@@ -1,17 +1,17 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BAA — сайты и веб-приложения</title>
-    <meta
-      name="description"
-      content="Портфолио BAA: 13+ запущенных продуктов, 36 веб-сервисов, Android-версии и автоматизация — от идеи до оплаты."
-    />
-    <meta name="theme-color" content="#e10600" />
+    <title>BAA — AI Product Maker: цифровые продукты от идеи до запуска</title>
+    <meta name="description" content="13+ собственных продуктов: AI-приложения, SaaS-платформы и Android-приложения с авторизацией, платежами и базами данных. Полный цикл разработки в одиночку." />
+    <meta property="og:title" content="BAA — AI Product Maker · Vibe Coder" />
+    <meta property="og:description" content="Превращаю идеи в работающие IT-продукты: AI, SaaS, веб-сервисы и Android. Архитектура, код, платежи и запуск — самостоятельно." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#090b14" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="BAA" />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
@@ -25,233 +25,271 @@
     <header class="site-header">
       <div class="wrap nav">
         <a class="brand" href="index.html"><span>BAA</span></a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
-          Меню
-        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Меню</button>
         <ul class="nav-links" id="nav-menu">
-          <li><a href="apps.html">Сложные приложения</a></li>
+          <li><a href="index.html" aria-current="page">Главная</a></li>
+          <li><a href="apps.html">Продукты</a></li>
           <li><a href="services.html">Веб-сервисы</a></li>
           <li><a href="mobile.html">Мобильные</a></li>
-          <li><a href="other.html">Другие услуги</a></li>
+          <li><a href="other.html">Реклама</a></li>
           <li><a href="about.html">Обо мне</a></li>
+          <li class="nav-cta"><a href="https://t.me/glaff23" target="_blank" rel="noopener">Обсудить проект</a></li>
         </ul>
       </div>
     </header>
 
     <main>
-      <div class="hero-shell hero-shell--home">
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-plane"></div>
-          <div class="hero-plane-b"></div>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="hero-kicker reveal">Portfolio / 2026 · Vibe Coder · AI Product Maker · Solo Developer</p>
+            <h1 class="reveal reveal-delay-1">Я создаю цифровые продукты, <span class="gradient-text">которые работают</span>.</h1>
+            <p class="hero-sub reveal reveal-delay-1">От идеи до запуска. В одиночку.</p>
+            <p class="hero-lead reveal reveal-delay-2">
+              Создаю <span class="word-rotate" data-words="AI-приложения|SaaS-платформы|веб-сервисы|Android-продукты">AI-приложения</span>:
+              архитектура, код, интеграция AI, платёжные системы, базы данных и запуск — самостоятельно, полным циклом.
+            </p>
+            <div class="hero-chips reveal reveal-delay-2">
+              <span class="chip">AI-powered development</span>
+              <span class="chip">Full-cycle products</span>
+              <span class="chip">Real working systems</span>
+            </div>
+            <div class="cta-row reveal reveal-delay-3">
+              <a class="btn btn-primary" href="apps.html">Смотреть проекты</a>
+              <a class="btn btn-ghost" href="https://t.me/glaff23" target="_blank" rel="noopener">Обсудить проект ↗</a>
+            </div>
+          </div>
+          <div class="hero-stage" aria-hidden="true">
+            <div class="hero-blob hero-blob--violet"></div>
+            <div class="hero-blob hero-blob--blue"></div>
+            <figure class="float-card float-card--a" style="--card-glow: rgba(129, 92, 255, 0.32); --card-dot: #815cff">
+              <img src="images/apps/govoriai/02-chat.png" alt="" width="1280" height="800" />
+              <figcaption>GovoriAI · голосовой AI-репетитор</figcaption>
+            </figure>
+            <figure class="float-card float-card--b" style="--card-glow: rgba(55, 125, 255, 0.3); --card-dot: #377dff">
+              <img src="images/apps/astronumer/04-chat.png" alt="" width="1280" height="800" loading="lazy" />
+              <figcaption>AstroNumer · расчёты + AI-чат</figcaption>
+            </figure>
+            <figure class="float-card float-card--c" style="--card-glow: rgba(71, 220, 197, 0.28); --card-dot: #47dcc5">
+              <img src="images/apps/mynutri/04-plan.png" alt="" width="1280" height="800" loading="lazy" />
+              <figcaption>MyNutri · персональный рацион</figcaption>
+            </figure>
+          </div>
         </div>
-        <div class="wrap hero-home">
-          <section class="hero">
-            <p class="hero-kicker reveal">Портфолио продуктов</p>
-            <h1 class="hero-brand reveal reveal-delay-1"><em>BAA</em></h1>
-            <p class="hero-lead reveal reveal-delay-1">
-              Вайбкодер и AI Product Maker: собираю веб-сервисы, MVP и
-              Android-версии в одиночку — от идеи до оплаты и деплоя.
-            </p>
-            <div class="cta-row reveal reveal-delay-2">
-              <a class="btn btn-primary" href="apps.html">Смотреть кейсы</a>
-              <a class="btn btn-ghost" href="services.html">Все веб-сервисы</a>
-              <a class="btn btn-ghost" href="https://t.me/glaff23" target="_blank" rel="noopener">Написать в Telegram</a>
-            </div>
-          </section>
+      </section>
+      <section class="stats wrap reveal" aria-label="Доказательства работы в цифрах">
+        <ul class="stat-grid">
+          <li class="stat" style="--stat-accent: #815cff">
+            <span class="stat-num"><span data-count="13" data-suffix="+">13+</span></span>
+            <span class="stat-title">собственных продуктов</span>
+            <span class="stat-note">спроектированы и запущены самостоятельно за полгода</span>
+          </li>
+          <li class="stat" style="--stat-accent: #377dff">
+            <span class="stat-num" data-count="36">36</span>
+            <span class="stat-title">живых демо</span>
+            <span class="stat-note">веб-сервисы, которые открываются и работают сразу</span>
+          </li>
+          <li class="stat" style="--stat-accent: #47dcc5">
+            <span class="stat-num" data-count="5">5</span>
+            <span class="stat-title">Android-приложений</span>
+            <span class="stat-note">опубликованы в RuStore — не прототипы, а релизы</span>
+          </li>
+          <li class="stat" style="--stat-accent: #ff7ad9">
+            <span class="stat-num" data-count="1">1</span>
+            <span class="stat-title">разработчик — полный цикл</span>
+            <span class="stat-note">идея → код → платежи → деплой → развитие</span>
+          </li>
+        </ul>
+      </section>
 
-          <section class="about reveal" aria-labelledby="about-heading">
-            <div class="section-head section-head--home">
-              <p class="eyebrow">Обо мне</p>
-              <h2 id="about-heading">От идеи до оплаты — в одиночку</h2>
-            </div>
-            <p class="about-lead">
-              Многолетний бэкграунд в IT и
-              <strong>13+ собственных продуктов</strong>, запущенных соло за
-              последние полгода: сайты, веб-приложения, Android-версии (TWA).
-              Собираю с AI-средствами разработки (Cursor, Claude Code) — от идеи
-              до платежей и деплоя за считанные дни. Работаю официально:
-              самозанятость, договор, чеки, ЮKassa.
-            </p>
-            <div class="about-grid">
-              <div class="fact">
-                <h3>Что делаю</h3>
-                <ul class="stack about-tags">
-                  <li>Веб-сервисы и MVP</li>
-                  <li>Сайты и лендинги под ключ</li>
-                  <li>Telegram-боты и mini-apps</li>
-                  <li>Парсеры и интеграции API</li>
-                  <li>Калькуляторы и дашборды</li>
-                  <li>Личные кабинеты и оплаты</li>
-                  <li>Автоматизация на ИИ</li>
-                </ul>
-              </div>
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack about-tags">
-                  <li>Python · Flask</li>
-                  <li>Next.js + Prisma</li>
-                  <li>TypeScript</li>
-                  <li>MySQL · PostgreSQL</li>
-                  <li>GPT / Claude / DeepSeek</li>
-                  <li>Ollama (локальные LLM)</li>
-                  <li>YooKassa</li>
-                  <li>API «Мой налог»</li>
-                  <li>Playwright</li>
-                  <li>Android (TWA)</li>
-                </ul>
-              </div>
-              <div class="fact">
-                <h3>Коротко</h3>
-                <ul class="stack about-tags">
-                  <li>13+ продуктов в проде</li>
-                  <li>36 живых демо</li>
-                  <li>5 приложений в RuStore</li>
-                  <li>Самозанятый · договор и чеки</li>
-                </ul>
-              </div>
-            </div>
-            <p class="about-more">
-              <a class="mini-link" href="about.html">Подробнее обо мне →</a>
-            </p>
-          </section>
-
-          <section class="home-featured reveal" aria-labelledby="featured-heading">
-            <div class="section-head section-head--home">
-              <p class="eyebrow">Избранные кейсы</p>
-              <h2 id="featured-heading">С чего посмотреть</h2>
-            </div>
-            <div class="mini-grid mini-grid--home">
-              <article class="mini-card">
-                <div class="mini-head">
-                  <h3>GovoriAI</h3>
-                  <span class="mini-kind">EdTech · 37 языков</span>
-                </div>
-                <p class="mini-desc">
-                  Голосовой AI-репетитор: живой диалог, разбор ошибок на родном
-                  языке, подписка и Android в RuStore.
-                </p>
-                <ul class="mini-facts">
-                  <li>37 языков: голос и текст</li>
-                  <li>Триал → подписка через ЮKassa</li>
-                </ul>
-                <a class="mini-link" href="apps.html#govoriai">Кейс →</a>
-              </article>
-              <article class="mini-card">
-                <div class="mini-head">
-                  <h3>AstroNumer</h3>
-                  <span class="mini-kind">Расчёты + AI · 44 методологии</span>
-                </div>
-                <p class="mini-desc">
-                  Расчёты по 44 методологиям и AI-чат, который опирается на
-                  реальные данные, а не на фантазии модели.
-                </p>
-                <ul class="mini-facts">
-                  <li>RAG на FAISS: ответы без выдумок</li>
-                  <li>Оплата на сайте и админ-панель</li>
-                </ul>
-                <a class="mini-link" href="apps.html#astronumer">Кейс →</a>
-              </article>
-              <article class="mini-card">
-                <div class="mini-head">
-                  <h3>MyNutri</h3>
-                  <span class="mini-kind">HealthTech · 1000+ ограничений</span>
-                </div>
-                <p class="mini-desc">
-                  Рационы с учётом болезней и аллергий, рецепт по фото,
-                  PDF-планы и Android-версия.
-                </p>
-                <ul class="mini-facts">
-                  <li>База «болезнь ↔ продукт»</li>
-                  <li>1000+ ограничений в подборе</li>
-                </ul>
-                <a class="mini-link" href="apps.html#mynutri">Кейс →</a>
-              </article>
-            </div>
-          </section>
-
-          <section class="home-catalog reveal reveal-delay-2" aria-labelledby="catalog-heading">
-            <div class="section-head section-head--home">
-              <p class="eyebrow">Каталог</p>
-              <h2 id="catalog-heading">Четыре направления работ</h2>
-            </div>
-
-            <nav class="gateway-list gateway-list--home" aria-label="Направления">
-              <a class="gateway" href="apps.html">
-                <span class="gateway-num">01</span>
-                <div>
-                  <h3 class="gateway-title">Сложные приложения</h3>
-                  <p class="gateway-desc">
-                    GovoriAI, DreamsFlow, AstroNumer, SkillsExpert, MyNutri,
-                    Фиксики, Hyro, Kid Plan и ещё 5 продуктов экосистемы
-                  </p>
-                </div>
-                <span class="gateway-arrow" aria-hidden="true">→</span>
-              </a>
-              <a class="gateway" href="services.html">
-                <span class="gateway-num">02</span>
-                <div>
-                  <h3 class="gateway-title">Веб-сервисы</h3>
-                  <p class="gateway-desc">
-                    36 сервисов: AI-продукты, B2B-калькуляторы, DevTools, генераторы
-                  </p>
-                </div>
-                <span class="gateway-arrow" aria-hidden="true">→</span>
-              </a>
-              <a class="gateway" href="mobile.html">
-                <span class="gateway-num">03</span>
-                <div>
-                  <h3 class="gateway-title">Мобильные</h3>
-                  <p class="gateway-desc">
-                    SkillsExpert, GovoriAI, DreamsFlow, MyNutri, AstroNumer — RuStore
-                  </p>
-                </div>
-                <span class="gateway-arrow" aria-hidden="true">→</span>
-              </a>
-              <a class="gateway" href="other.html">
-                <span class="gateway-num">04</span>
-                <div>
-                  <h3 class="gateway-title">Другие услуги</h3>
-                  <p class="gateway-desc">Реклама: баннеры и ролики для экосистемы</p>
-                </div>
-                <span class="gateway-arrow" aria-hidden="true">→</span>
-              </a>
-            </nav>
-          </section>
-
-          <section class="home-contact reveal" id="contact" aria-labelledby="contact-heading">
-            <div class="section-head section-head--home">
-              <p class="eyebrow">Связаться</p>
-              <h2 id="contact-heading">Обсудим задачу?</h2>
-            </div>
-            <p class="about-lead">
-              Напишите в Telegram или на почту: задам пару вопросов и предложу
-              план первой версии со сроками и сметой. Работаю официально —
-              договор, чеки, закрывающие документы.
-            </p>
-            <div class="contact-row">
-              <a class="contact-card" href="https://t.me/glaff23" target="_blank" rel="noopener">
-                <span class="contact-label">Telegram</span>
-                <span class="contact-value">@glaff23</span>
-                <span class="contact-note">Самый быстрый способ — обычно отвечаю в тот же день</span>
-              </a>
-              <a class="contact-card" href="mailto:budkina.anna@gmail.com">
-                <span class="contact-label">Почта</span>
-                <span class="contact-value">budkina.anna@gmail.com</span>
-                <span class="contact-note">Для ТЗ, договоров и закрывающих документов</span>
-              </a>
-            </div>
-          </section>
+      <section class="section wrap" id="featured">
+        <div class="section-head reveal">
+          <p class="eyebrow">03 · Featured products</p>
+          <h2>Не список технологий. <span class="gradient-text">Работающие продукты.</span></h2>
+          <p>Три продукта — три разные инженерные задачи: голосовой AI, объяснимые расчёты с RAG и персонализация на медицинских ограничениях.</p>
         </div>
-      </div>
+
+        <article class="case-card reveal" style="--project-accent: #815cff">
+          <div class="case-media shot">
+            <img src="images/apps/govoriai/02-chat.png" alt="GovoriAI: живой диалог с AI и разбором ошибок" width="1280" height="800" loading="lazy" />
+          </div>
+          <div>
+            <div class="case-tags"><span class="case-num">01</span><span>EdTech · AI</span><span class="badge-live">Live product</span></div>
+            <h3>GovoriAI</h3>
+            <p class="case-tagline">Learn languages by actually speaking them.</p>
+            <ul class="case-stats"><li>37 языков</li><li>Voice AI</li><li>Web + Android</li><li>Подписка</li></ul>
+            <p class="case-desc">Голосовой AI-репетитор: диалоги, распознавание речи, разбор ошибок на родном языке, персональный прогресс и оплата через YooKassa.</p>
+            <p class="case-demo"><strong>Что демонстрирует</strong>Голосовые технологии · AI-логика · авторизация · биллинг · мобильная версия.</p>
+            <div class="case-actions">
+              <a class="btn btn-primary" href="https://govori-ai.ru" target="_blank" rel="noopener">Посмотреть продукт ↗</a>
+              <a class="mini-link" href="apps.html#govoriai">Полный кейс →</a>
+            </div>
+          </div>
+        </article>
+        <article class="case-card reveal" style="--project-accent: #377dff">
+          <div class="case-media shot">
+            <img src="images/apps/astronumer/04-chat.png" alt="AstroNumer: персональный расчёт и AI-интерпретация" width="1280" height="800" loading="lazy" />
+          </div>
+          <div>
+            <div class="case-tags"><span class="case-num">02</span><span>AI · Data · RAG</span><span class="badge-live">Live product</span></div>
+            <h3>AstroNumer</h3>
+            <p class="case-tagline">Complex calculations. Intelligent interpretation.</p>
+            <ul class="case-stats"><li>44 методологии</li><li>RAG / FAISS</li><li>PDF</li><li>AI Chat</li></ul>
+            <p class="case-desc">Платформа персональных расчётов с AI-интерпретациями, чатом на реальных данных, фоновыми задачами, PDF-отчётами и платной подпиской.</p>
+            <p class="case-demo"><strong>Что демонстрирует</strong>Сложные алгоритмы · RAG · Celery и Redis · мультиязычность · платежи.</p>
+            <div class="case-actions">
+              <a class="btn btn-primary" href="https://astro-numer.ru" target="_blank" rel="noopener">Посмотреть продукт ↗</a>
+              <a class="mini-link" href="apps.html#astronumer">Полный кейс →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case-card reveal" style="--project-accent: #47dcc5">
+          <div class="case-media shot">
+            <img src="images/apps/mynutri/04-plan.png" alt="MyNutri: персональный план питания на день с КБЖУ" width="1280" height="800" loading="lazy" />
+          </div>
+          <div>
+            <div class="case-tags"><span class="case-num">03</span><span>HealthTech · AI</span><span class="badge-live">Live product</span></div>
+            <h3>MyNutri</h3>
+            <p class="case-tagline">Personal nutrition. Built around the individual.</p>
+            <ul class="case-stats"><li>AI nutrition</li><li>RAG</li><li>1000+ ограничений</li><li>Android</li></ul>
+            <p class="case-desc">Персональные рационы, рецепты, КБЖУ, учёт заболеваний и аллергий, список покупок и AI-генерация с опорой на базу пищевых ограничений.</p>
+            <p class="case-demo"><strong>Что демонстрирует</strong>Структурированные данные · семантический поиск · AI · сложная бизнес-логика.</p>
+            <div class="case-actions">
+              <a class="btn btn-primary" href="https://my-nutri.ru" target="_blank" rel="noopener">Посмотреть продукт ↗</a>
+              <a class="mini-link" href="apps.html#mynutri">Полный кейс →</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section wrap" id="capabilities">
+        <div class="section-head reveal">
+          <p class="eyebrow">04 · Capabilities</p>
+          <h2>Не ограничиваюсь одним типом разработки. Создаю целые цифровые системы.</h2>
+        </div>
+        <div class="cap-grid">
+          <a class="cap-card reveal" style="--cap-accent: #815cff" href="apps.html?cat=ai">
+            <span class="cap-num">01 / AI</span><h3>AI Products</h3>
+            <p>AI-ассистенты, RAG, голосовые интерфейсы, компьютерное зрение и генерация контента.</p>
+            <span class="cap-more">Смотреть AI-проекты →</span>
+          </a>
+          <a class="cap-card reveal reveal-delay-1" style="--cap-accent: #377dff" href="apps.html?cat=saas">
+            <span class="cap-num">02 / SaaS</span><h3>SaaS Platforms</h3>
+            <p>Личные кабинеты, роли, подписки, биллинг, аналитика и сложная продуктовая логика.</p>
+            <span class="cap-more">Смотреть платформы →</span>
+          </a>
+          <a class="cap-card reveal reveal-delay-2" style="--cap-accent: #47dcc5" href="apps.html?cat=mobile">
+            <span class="cap-num">03 / Mobile</span><h3>Web & Mobile</h3>
+            <p>Веб-приложения, MVP, Android TWA, адаптивные интерфейсы и push-уведомления.</p>
+            <span class="cap-more">Смотреть мобильные →</span>
+          </a>
+          <a class="cap-card reveal reveal-delay-3" style="--cap-accent: #ff7ad9" href="apps.html?cat=automation">
+            <span class="cap-num">04 / API</span><h3>Automation</h3>
+            <p>Собственные API, интеграции, парсеры, бизнес-процессы и локальные AI-модели.</p>
+            <span class="cap-more">Смотреть автоматизацию →</span>
+          </a>
+        </div>
+      </section>
+      <section class="section wrap" id="approach">
+        <div class="vibe-panel reveal">
+          <p class="eyebrow">05 · My development approach</p>
+          <h2>I don't just prompt AI. <span class="gradient-text">I build products with it.</span></h2>
+          <p class="vibe-lead">Vibe Coding для меня — не способ получить случайный результат по одному запросу. AI становится полноценным инструментом инженерной работы: помогает проектировать, писать и рефакторить код, исследовать решения и ускорять разработку. Но архитектура, продуктовая логика, интеграции, проверка и запуск должны работать в реальности.</p>
+          <ol class="vibe-steps">
+            <li><span class="vibe-num">01</span><h3>Idea</h3><p>Концепция, сценарии и структура продукта.</p></li>
+            <li><span class="vibe-num">02</span><h3>AI</h3><p>AI-assisted development с Cursor и Claude Code.</p></li>
+            <li><span class="vibe-num">03</span><h3>Engineering</h3><p>Архитектура, backend, frontend и базы данных.</p></li>
+            <li><span class="vibe-num">04</span><h3>Integration</h3><p>API, AI-сервисы, платежи и уведомления.</p></li>
+            <li><span class="vibe-num">05</span><h3>Testing</h3><p>Проверка сценариев, отладка и исправления.</p></li>
+            <li><span class="vibe-num">06</span><h3>Launch</h3><p>Деплой, публикация и развитие продукта.</p></li>
+          </ol>
+          <div class="toolbelt" aria-label="Основные инструменты">
+            <span>Cursor</span><span>Claude Code</span><span>GPT</span><span>Python</span><span>Flask</span><span>FastAPI</span><span>Next.js</span><span>MySQL</span><span>Redis</span><span>FAISS</span><span>YooKassa</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="stack">
+        <div class="section-head reveal">
+          <p class="eyebrow">06 · My tech universe</p>
+          <h2>Технологический арсенал</h2>
+          <p>Основные инструменты и дополнительные технологии, которые уже применены в работающих продуктах.</p>
+        </div>
+        <div class="tech-grid">
+          <div class="tech-group reveal" style="--tech-accent: #815cff"><h3>AI & LLM</h3><ul><li>GPT</li><li>Claude</li><li>DeepSeek</li><li>Ollama</li><li>RAG</li><li>FAISS</li><li>TTS</li><li>Web Speech API</li></ul></div>
+          <div class="tech-group reveal" style="--tech-accent: #377dff"><h3>Backend</h3><ul><li>Python</li><li>Flask</li><li>FastAPI</li><li>Next.js</li><li>Prisma</li><li>SQLAlchemy</li><li>JWT</li></ul></div>
+          <div class="tech-group reveal" style="--tech-accent: #47dcc5"><h3>Data</h3><ul><li>MySQL</li><li>PostgreSQL</li><li>SQLite</li><li>Redis</li><li>Yandex Object Storage</li></ul></div>
+          <div class="tech-group reveal" style="--tech-accent: #ff7ad9"><h3>Frontend</h3><ul><li>TypeScript</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Jinja2</li></ul></div>
+          <div class="tech-group reveal" style="--tech-accent: #a78bfa"><h3>Infrastructure</h3><ul><li>Celery</li><li>REST API</li><li>Playwright</li><li>Web Push</li><li>Vercel</li><li>Beget</li></ul></div>
+          <div class="tech-group reveal" style="--tech-accent: #60a5fa"><h3>Payments & Mobile</h3><ul><li>YooKassa</li><li>Android TWA</li><li>RuStore</li><li>OAuth</li><li>MAX auth</li></ul></div>
+        </div>
+      </section>
+
+      <section class="section wrap" id="process">
+        <div class="section-head reveal">
+          <p class="eyebrow">07 · How I work</p>
+          <h2>От первого разговора до работающего продукта</h2>
+          <p>Без бесконечной передачи задач между подрядчиками: понимание задачи, проектирование, разработка, интеграции и запуск — в одних руках.</p>
+        </div>
+        <div class="how-grid">
+          <div class="how-step reveal"><span class="how-num">01</span><h3>Discovery</h3><p>Разбираемся в бизнес-задаче, пользовательских сценариях и приоритетах. Фиксируем границы первой версии и реалистичные сроки.</p></div>
+          <div class="how-step reveal reveal-delay-1"><span class="how-num">02</span><h3>Build</h3><p>Создаю первую версию, проверяю ключевые сценарии, подключаю базу данных, AI, авторизацию, платежи и нужные сервисы.</p></div>
+          <div class="how-step reveal reveal-delay-2"><span class="how-num">03</span><h3>Launch & Improve</h3><p>Деплой, тестирование, публикация и аналитика. Собираем обратную связь и развиваем продукт по понятным договорённостям.</p></div>
+        </div>
+        <div class="proofline reveal">
+          <strong>Не только красивые демо. Вот что реально работает</strong>
+          <ul><li>Авторизация</li><li>Личные кабинеты</li><li>Платежи и подписки</li><li>Базы данных</li><li>Собственные API</li><li>Фоновые задачи</li><li>Android-версии</li><li>Push-уведомления</li></ul>
+        </div>
+      </section>
+      <section class="section wrap" id="catalog">
+        <div class="section-head reveal">
+          <p class="eyebrow">08 · Explore the ecosystem</p>
+          <h2>Вся экосистема продуктов</h2>
+        </div>
+        <nav class="gateway-list" aria-label="Каталоги работ">
+          <a class="gateway reveal" href="apps.html"><span class="gateway-num">01</span><div><h3 class="gateway-title">Продукты и кейсы</h3><p class="gateway-desc">13 продуктов: 6 флагманских кейсов и 7 сервисов экосистемы</p></div><span class="gateway-arrow" aria-hidden="true">→</span></a>
+          <a class="gateway reveal" href="services.html"><span class="gateway-num">02</span><div><h3 class="gateway-title">Веб-сервисы</h3><p class="gateway-desc">36 живых демо: AI-продукты, B2B-калькуляторы, DevTools и генераторы</p></div><span class="gateway-arrow" aria-hidden="true">→</span></a>
+          <a class="gateway reveal" href="mobile.html"><span class="gateway-num">03</span><div><h3 class="gateway-title">Мобильные приложения</h3><p class="gateway-desc">5 приложений в RuStore: SkillsExpert, GovoriAI, DreamsFlow, MyNutri, AstroNumer</p></div><span class="gateway-arrow" aria-hidden="true">→</span></a>
+          <a class="gateway reveal" href="other.html"><span class="gateway-num">04</span><div><h3 class="gateway-title">Рекламные креативы</h3><p class="gateway-desc">Баннеры и видеоролики для продуктов собственной экосистемы</p></div><span class="gateway-arrow" aria-hidden="true">→</span></a>
+        </nav>
+      </section>
+
+      <section class="section wrap" id="about">
+        <div class="section-head reveal">
+          <p class="eyebrow">09 · About</p>
+          <h2>За каждым продуктом — один человек, много инженерной работы и любовь к созданию нового.</h2>
+        </div>
+        <p class="about-lead reveal">Я — BAA, независимый AI Product Maker и Vibe Coder. У меня многолетний бэкграунд в IT и практический опыт самостоятельного создания цифровых продуктов. Я превращаю сложные идеи в работающие системы: от инструментов автоматизации до AI-платформ с базами данных, авторизацией, платежами и мобильными приложениями. Быстро исследую, продуманно проектирую, активно использую AI-инструменты и довожу результат до работающего состояния.</p>
+        <div class="about-grid">
+          <div class="fact reveal"><h3>Мой вклад</h3><p>Продуктовая концепция, архитектура, backend и frontend, AI-интеграции, проектирование баз данных, платежи, тестирование, деплой и публикация.</p></div>
+          <div class="fact reveal reveal-delay-1"><h3>Что меня интересует</h3><p>Задачи, где нужно не просто написать код, а создать продукт, который действительно решает проблему и может развиваться.</p></div>
+          <div class="fact reveal reveal-delay-2"><h3>Официально</h3><p>Самозанятость, договор, чеки через «Мой налог» и закрывающие документы. Понятный процесс и прозрачные договорённости.</p></div>
+        </div>
+        <p class="about-more reveal"><a class="mini-link" href="about.html">Подробнее об опыте и процессе →</a></p>
+      </section>
+
+      <section class="section wrap" id="contact">
+        <div class="section-head reveal">
+          <p class="eyebrow">10 · Contact</p>
+          <h2>Есть идея? <span class="gradient-text">Давай превратим её в продукт.</span></h2>
+          <p>Расскажите, что вы хотите создать. Я помогу определить функциональность, предложу технический подход и оценю разработку первой версии.</p>
+        </div>
+        <div class="contact-row">
+          <a class="contact-card reveal" href="https://t.me/glaff23" target="_blank" rel="noopener"><span class="contact-label">Telegram</span><span class="contact-value">@glaff23</span><span class="contact-note">Обсудить проект — обычно отвечаю в тот же день</span></a>
+          <a class="contact-card reveal reveal-delay-1" href="mailto:budkina.anna@gmail.com"><span class="contact-label">Email</span><span class="contact-value">budkina.anna@gmail.com</span><span class="contact-note">Для ТЗ, договоров и закрывающих документов</span></a>
+        </div>
+        <p class="contact-legal reveal">Работаю официально: договор, чеки, самозанятость.</p>
+      </section>
     </main>
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <span>BAA · портфолио продуктов</span>
+        <span>BAA · Ideas are everywhere. I turn them into products.</span>
         <nav class="footer-contacts" aria-label="Контакты">
           <a href="https://t.me/glaff23" target="_blank" rel="noopener">Telegram @glaff23</a>
           <a href="mailto:budkina.anna@gmail.com">budkina.anna@gmail.com</a>
-          <a href="apps.html">Смотреть кейсы →</a>
+          <a href="apps.html">Продукты →</a>
         </nav>
       </div>
     </footer>

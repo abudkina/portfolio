@@ -1,17 +1,17 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Сложные приложения — BAA</title>
-    <meta
-      name="description"
-      content="Кейсы сложных приложений: GovoriAI, DreamsFlow, AstroNumer, SkillsExpert, MyNutri, Фиксики."
-    />
-    <meta name="theme-color" content="#e10600" />
+    <title>Продукты и кейсы — BAA · AI Product Maker</title>
+    <meta name="description" content="13 цифровых продуктов BAA: GovoriAI, DreamsFlow, AstroNumer, SkillsExpert, MyNutri, Фиксики и другие AI-, SaaS-, EdTech- и Android-разработки." />
+    <meta property="og:title" content="BAA — Not just websites. Real digital products." />
+    <meta property="og:description" content="AI-платформы, SaaS, мобильные приложения и автоматизация: рабочая логика, интерфейсы и полная технологическая реализация." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#090b14" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="BAA" />
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="icon" href="icons/favicon.svg" type="image/svg+xml" />
@@ -25,1100 +25,355 @@
     <header class="site-header">
       <div class="wrap nav">
         <a class="brand" href="index.html"><span>BAA</span></a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
-          Меню
-        </button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Меню</button>
         <ul class="nav-links" id="nav-menu">
-          <li><a href="apps.html" aria-current="page">Сложные приложения</a></li>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="apps.html" aria-current="page">Продукты</a></li>
           <li><a href="services.html">Веб-сервисы</a></li>
           <li><a href="mobile.html">Мобильные</a></li>
-          <li><a href="other.html">Другие услуги</a></li>
+          <li><a href="other.html">Реклама</a></li>
           <li><a href="about.html">Обо мне</a></li>
+          <li class="nav-cta"><a href="https://t.me/glaff23" target="_blank" rel="noopener">Обсудить проект</a></li>
         </ul>
       </div>
     </header>
 
     <main>
       <div class="wrap page-hero">
-        <p class="eyebrow reveal">01 · Каталог</p>
-        <h1 class="reveal reveal-delay-1">Сложные приложения</h1>
-        <p class="reveal reveal-delay-2">
-          Полноценные приложения и AI-платформы с подписками, платежами и
-          глубокой продуктовой логикой — не лендинги, а работающие сервисы.
-          Шесть флагманов и ещё семь продуктов экосистемы.
-        </p>
+        <p class="eyebrow reveal">BAA / Product portfolio / 2026</p>
+        <h1 class="reveal reveal-delay-1">Not just websites.<br /><span class="gradient-text">Real digital products.</span></h1>
+        <p class="lead-en reveal reveal-delay-2">Я создаю целые IT-системы.</p>
+        <p class="reveal reveal-delay-2">AI-платформы, SaaS, мобильные приложения, автоматизация и собственные цифровые продукты. Каждый проект — работающая логика, интерфейс и технологическая реализация.</p>
+        <div class="hero-stats-inline reveal reveal-delay-2">
+          <div class="hs"><b>13+</b><span>продуктов</span></div>
+          <div class="hs"><b>6</b><span>флагманских кейсов</span></div>
+          <div class="hs"><b>7</b><span>других продуктов</span></div>
+        </div>
       </div>
 
       <div class="wrap">
-        <!-- GovoriAI -->
-        <article id="govoriai" class="project reveal" style="--project-accent: #c4102e">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 01</span>
-              <a class="project-link" href="https://govori-ai.ru" target="_blank" rel="noopener"
-                >govori-ai.ru ↗</a
-              >
+        <div class="filter-bar reveal" id="apps-filters" role="toolbar" aria-label="Фильтр продуктов по направлениям">
+          <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">Все проекты</button>
+          <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false">AI Products</button>
+          <button type="button" class="filter-chip" data-filter="saas" aria-pressed="false">SaaS & Platforms</button>
+          <button type="button" class="filter-chip" data-filter="edtech" aria-pressed="false">EdTech</button>
+          <button type="button" class="filter-chip" data-filter="health" aria-pressed="false">HealthTech</button>
+          <button type="button" class="filter-chip" data-filter="automation" aria-pressed="false">Automation</button>
+          <button type="button" class="filter-chip" data-filter="mobile" aria-pressed="false">Mobile Apps</button>
+        </div>
+        <p class="filter-status" id="apps-filter-status" aria-live="polite">Все проекты · 13 продуктов</p>
+
+        <section id="flagships" data-filter-section aria-label="Флагманские продукты">
+          <article id="govoriai" class="project reveal" data-cats="ai saas edtech mobile" style="--project-accent: #815cff">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">01 / AI · EdTech</span><span class="badge-live">Live product</span><a class="project-link" href="https://govori-ai.ru" target="_blank" rel="noopener">govori-ai.ru ↗</a></div>
+              <h2>GovoriAI</h2>
+              <p class="project-tagline">Не учить язык. Начать на нём говорить.</p>
+              <ul class="case-stats"><li>37 языков</li><li>Voice AI</li><li>Web + Android</li><li>Подписка</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
             </div>
-            <h2>GovoriAI</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                AI-репетитор для разговорной практики иностранных языков. Живой
-                диалог вместо учебника: бот говорит, слушает, сразу правит ошибки
-                и показывает прогресс. 37 языков, голос + текст, озвучка,
-                темы, личный кабинет. На ходу — «Как сказать?»: перевод своих мыслей
-                в естественную фразу.
-              </p>
-              <ul class="project-features">
-                <li>37 языков: голосовой и текстовый диалог с AI-собеседником</li>
-                <li>«Как сказать?» — перевод мысли в естественную фразу на целевом языке</li>
-                <li>Разбор ошибок после каждого ответа на родном языке + оценка</li>
-                <li>Профиль слабых мест, уровень, балл и история прогресса</li>
-                <li>Темы для разговора, настройки голоса, скорости речи и языка</li>
-                <li>Web Speech API: распознавание и синтез речи в браузере</li>
-                <li>Android-приложение в RuStore + Web Push-уведомления</li>
-                <li>Авторизация через email и MAX · личный кабинет с подпиской</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Не «переводчик», а собеседник-учитель: «Как сказать?» переводит
-                  мысль в живую фразу; после каждого ответа — разбор ошибок на
-                  родном языке, оценка и профиль слабых мест.
-                </p>
-              </div>
-            </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack">
-                  <li>Flask</li>
-                  <li>HTML/CSS/JS</li>
-                  <li>MySQL</li>
-                  <li>AI</li>
-                  <li>Web Speech API</li>
-                  <li>YooKassa</li>
-                  <li>Android</li>
-                  <li>Web Push</li>
-                  <li>MAX auth</li>
-                  <li>SMTP</li>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">Голосовой AI-собеседник с распознаванием речи, анализом ошибок, персональным прогрессом и подпиской. Живой диалог вместо учебника: бот говорит, слушает, сразу правит ошибки и помогает перевести свою мысль в естественную фразу.</p>
+                <ul class="project-features">
+                  <li>37 языков: голосовой и текстовый диалог с AI-собеседником</li>
+                  <li>«Как сказать?» — перевод мысли в естественную фразу на целевом языке</li>
+                  <li>Разбор ошибок после каждого ответа на родном языке + оценка</li>
+                  <li>Профиль слабых мест, уровень, балл и история прогресса</li>
+                  <li>Web Speech API: распознавание и синтез речи в браузере</li>
+                  <li>Email и MAX auth · личный кабинет · Web Push · Android в RuStore</li>
                 </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>Не «переводчик», а собеседник-учитель: разбор каждого ответа, профиль слабых мест и темы для практики формируют персональный цикл обучения.</p></div>
               </div>
-              <div class="fact">
-                <h3>Монетизация</h3>
-                <p>
-                  Freemium: триал 3 сообщения / 24 ч → подписка через YooKassa.
-                  Неделя 299 ₽ · месяц 999 ₽ · год 9999 ₽.
-                </p>
-              </div>
-              <p>
-                <a class="btn btn-primary" href="https://govori-ai.ru" target="_blank" rel="noopener"
-                  >Открыть сервис</a
-                >
-              </p>
-            </div>
-          </div>
-
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Разговорная практика без преподавателя и расписания — с
-                обратной связью по каждому ответу, а не «уроки с теорией».
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                Диалог голосом и текстом на 37 языках, разбор ошибок на родном
-                языке, «Как сказать?», профиль слабых мест, подписка через
-                ЮKassa, Android в RuStore и push-уведомления.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                EdTech и языковым школам, сервисам с подпиской, любым продуктам
-                с голосовым AI-интерфейсом.
-              </p>
-            </div>
-          </div>
-
-          <div class="shot-gallery shot-gallery--web" aria-label="Скриншоты GovoriAI">
-            <figure class="shot">
-              <img
-                src="images/apps/govoriai/02-chat.png"
-                alt="GovoriAI: диалог с разбором ошибок"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Живой диалог + пояснения</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/govoriai/03-errors.png"
-                alt="GovoriAI: анализ ошибок"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Анализ ошибок и советы</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/govoriai/01-progress.png"
-                alt="GovoriAI: прогресс и уровень"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Уровень, балл, сильные стороны</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/govoriai/04-settings.png"
-                alt="GovoriAI: настройки"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Языки, голос, скорость речи</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- DreamsFlow -->
-        <article id="dreamsflow" class="project reveal" style="--project-accent: #a30e26">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 02</span>
-              <a class="project-link" href="https://dreams-flow.ru" target="_blank" rel="noopener"
-                >dreams-flow.ru ↗</a
-              >
-            </div>
-            <h2>DreamsFlow</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                AI-тренер по достижению целей — не терапия. Пользователь задаёт
-                желания (описание, страхи, срок), сервис генерирует персональные
-                медитации и аффирмации на базе КПТ, MBSR, НЛП, визуализации и др.,
-                плюс дневник состояния: настроение, мысли, динамика.
-              </p>
-              <ul class="project-features">
-                <li>Желания с описанием, страхами и дедлайном — основа персонального контента</li>
-                <li>AI-генерация медитаций и аффирмаций под конкретную цель</li>
-                <li>КПТ, MBSR, НЛП, визуализация и другие психотехники на выбор</li>
-                <li>Ротация фокуса за неделю без повторов метафор и формулировок</li>
-                <li>TTS-озвучка + клон голоса пользователя для практик</li>
-                <li>Дневник состояния: настроение, мысли, динамика — всегда бесплатно</li>
-                <li>Тесты самопознания по сферам жизни и каталог техник</li>
-                <li>Android в RuStore · Web Push · JWT-авторизация · баланс + подписка</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Медитации не «общие», а под конкретные желания: ротация фокуса
-                  за неделю, без повторов метафор, настраиваемые психотехники +
-                  озвучка, в том числе клон голоса.
-                </p>
+              <div class="facts">
+                <div class="fact"><h3>Стек</h3><ul class="stack"><li>Flask</li><li>HTML/CSS/JS</li><li>MySQL</li><li>AI</li><li>Web Speech API</li><li>YooKassa</li><li>Android</li><li>Web Push</li><li>MAX auth</li></ul></div>
+                <div class="fact"><h3>Монетизация</h3><p>Freemium: триал 3 сообщения / 24 ч → подписка через YooKassa. Неделя 299 ₽ · месяц 999 ₽ · год 9999 ₽.</p></div>
+                <p><a class="btn btn-primary" href="https://govori-ai.ru" target="_blank" rel="noopener">Открыть живой сервис ↗</a></p>
               </div>
             </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack">
-                  <li>FastAPI</li>
-                  <li>SQLAlchemy</li>
-                  <li>MySQL / SQLite</li>
-                  <li>JWT · bcrypt</li>
-                  <li>AI</li>
-                  <li>TTS · клон голоса</li>
-                  <li>ЮKassa</li>
-                  <li>HTML/JS/CSS</li>
-                  <li>Android</li>
-                  <li>Web Push</li>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Разговорная практика без преподавателя и расписания — с обратной связью по каждому ответу, а не уроки с теорией.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>AI-диалог и speech pipeline, персональная модель прогресса, авторизация, биллинг, push-уведомления и Android TWA.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>Голосовые AI-интерфейсы, EdTech, языковые школы и подписочные сервисы с персональной аналитикой.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & architecture</li><li>Backend & frontend</li><li>AI и voice integration</li><li>Database design</li><li>Payments & subscriptions</li><li>Deployment & Android</li></ul></div>
+            <div class="shot-gallery" aria-label="Скриншоты GovoriAI">
+              <figure class="shot"><img src="images/apps/govoriai/02-chat.png" alt="GovoriAI: диалог с разбором ошибок" width="1280" height="800" loading="lazy" /><figcaption>Живой диалог + пояснения</figcaption></figure>
+              <figure class="shot"><img src="images/apps/govoriai/03-errors.png" alt="GovoriAI: анализ ошибок" width="1280" height="800" loading="lazy" /><figcaption>Анализ ошибок и советы</figcaption></figure>
+              <figure class="shot"><img src="images/apps/govoriai/01-progress.png" alt="GovoriAI: прогресс и уровень" width="1280" height="800" loading="lazy" /><figcaption>Уровень, балл, сильные стороны</figcaption></figure>
+              <figure class="shot"><img src="images/apps/govoriai/04-settings.png" alt="GovoriAI: настройки" width="1280" height="800" loading="lazy" /><figcaption>Языки, голос, скорость речи</figcaption></figure>
+            </div>
+          </article>
+          <article id="dreamsflow" class="project reveal" data-cats="ai saas health mobile" style="--project-accent: #a78bfa">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">02 / AI · Wellness</span><span class="badge-live">Live product</span><a class="project-link" href="https://dreams-flow.ru" target="_blank" rel="noopener">dreams-flow.ru ↗</a></div>
+              <h2>DreamsFlow</h2>
+              <p class="project-tagline">AI wellness platform, built around your goal.</p>
+              <ul class="case-stats"><li>AI-генерация</li><li>TTS + клон голоса</li><li>Дневник</li><li>Web + Android</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">AI-тренер по достижению целей — не терапия. Пользователь описывает желание, страхи и срок, а сервис генерирует персональные медитации и аффирмации на базе КПТ, MBSR, НЛП и визуализации. Дневник отслеживает настроение, мысли и динамику.</p>
+                <ul class="project-features">
+                  <li>AI-генерация медитаций и аффирмаций под конкретную цель</li>
+                  <li>Ротация фокуса за неделю без повторов метафор и формулировок</li>
+                  <li>TTS-озвучка + клон голоса пользователя для практик</li>
+                  <li>Дневник состояния: настроение, мысли, динамика — всегда бесплатно</li>
+                  <li>Тесты самопознания по сферам жизни и каталог техник</li>
+                  <li>JWT-авторизация · баланс + подписка · Android · Web Push</li>
                 </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>Персонализация не ограничивается именем в тексте: желание, страхи, срок, выбранные психотехники и история практик влияют на генерируемый контент и аудио.</p></div>
               </div>
-              <div class="fact">
-                <h3>Монетизация</h3>
-                <p>
-                  1 день бесплатно после регистрации. Дневник всегда бесплатно.
-                  Генерация медитаций и аффирмаций — по подписке от 299 ₽/мес
-                  через ЮKassa (баланс + подписка).
-                </p>
-              </div>
-              <p>
-                <a class="btn btn-primary" href="https://dreams-flow.ru" target="_blank" rel="noopener"
-                  >Открыть сервис</a
-                >
-              </p>
-            </div>
-          </div>
-
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Уйти от «общих» медитаций: человек задаёт желание, страхи и
-                срок — и получает практики под свою цель.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                Генерация медитаций и аффирмаций на базе КПТ, MBSR, НЛП и
-                визуализации, ротация без повторов, TTS и клон голоса, дневник
-                состояния, Android в RuStore.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                Wellness- и психологическим сервисам, аудио-подпискам и
-                приложениям привычек — там, где важны персонализация
-                и ежедневный ритуал.
-              </p>
-            </div>
-          </div>
-
-          <div class="shot-gallery shot-gallery--web" aria-label="Скриншоты DreamsFlow">
-            <figure class="shot">
-              <img
-                src="images/apps/dreamsflow/04-cabinet.png"
-                alt="DreamsFlow: кабинет"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Кабинет AI-тренера</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/dreamsflow/03-practice.png"
-                alt="DreamsFlow: практика визуализации"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Медитации и аффирмации</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/dreamsflow/02-diary.png"
-                alt="DreamsFlow: дневник состояния"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Дневник настроения</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/dreamsflow/01-tests.png"
-                alt="DreamsFlow: тесты самопознания"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Тесты по сферам жизни</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- AstroNumer -->
-        <article id="astronumer" class="project reveal" style="--project-accent: #8e0b20">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 03</span>
-              <a class="project-link" href="https://astro-numer.ru" target="_blank" rel="noopener"
-                >astro-numer.ru ↗</a
-              >
-            </div>
-            <h2>AstroNumer</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                Профессиональная платформа персональных расчётов: точные
-                алгоритмы, многолетние методологии и современный AI. 44 метода,
-                многие из которых больше нигде не встречаются. Расчёты по данным
-                рождения + интерпретации + чат.
-              </p>
-              <p class="project-concept">
-                Сервисы: натал, совместимость, прогнозы, транзиты, ежедневный
-                гороскоп, PDF, блог/SEO, RU/EN.
-              </p>
-              <ul class="project-features">
-                <li>44 методологии: астрология, нумерология, Джйотиш, Матрица судьбы и др.</li>
-                <li>Натальная карта, совместимость, транзиты, прогнозы, ежедневный гороскоп</li>
-                <li>AI-интерпретация расчётов + чат с опорой на реальные данные (RAG · FAISS)</li>
-                <li>Персональные знания: профиль пользователя для контекста AI</li>
-                <li>Хиромантия по фото ладони — отдельная CV-модель</li>
-                <li>Пересечения методологий и мультисистемный синтез</li>
-                <li>PDF-отчёты · блог и SEO-контент · RU/EN интерфейс</li>
-                <li>Celery + Redis для фоновых расчётов · Android · Push · ЮKassa</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Мультисистемный ИИ-синтез: канонические расчёты по 44 школам →
-                  интерпретация и чат с опорой на реальные данные, плюс пересечения
-                  методологий и хиромантия по фото на отдельной модели.
-                </p>
+              <div class="facts">
+                <div class="fact"><h3>Стек</h3><ul class="stack"><li>FastAPI</li><li>SQLAlchemy</li><li>MySQL / SQLite</li><li>JWT · bcrypt</li><li>AI</li><li>TTS</li><li>YooKassa</li><li>Android</li><li>Web Push</li></ul></div>
+                <div class="fact"><h3>Монетизация</h3><p>1 день бесплатно после регистрации. Дневник всегда бесплатно. Генерация — по подписке от 299 ₽/мес через YooKassa.</p></div>
+                <p><a class="btn btn-primary" href="https://dreams-flow.ru" target="_blank" rel="noopener">Открыть живой сервис ↗</a></p>
               </div>
             </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack">
-                  <li>Flask · Jinja2</li>
-                  <li>Vanilla JS/CSS</li>
-                  <li>MySQL · Redis</li>
-                  <li>Celery</li>
-                  <li>AI</li>
-                  <li>RAG · FAISS</li>
-                  <li>ЮKassa</li>
-                  <li>Yandex Object Storage</li>
-                  <li>Android · Push</li>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Уйти от общих медитаций: человек задаёт желание, страхи и срок — и получает практики под свою цель.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>Генеративный контент с ограничениями повторов, TTS и клонирование голоса, дневник, JWT и подписочная механика.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>Wellness, аудио-подписки, приложения привычек и сервисы с ежедневным персональным контентом.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & architecture</li><li>FastAPI & frontend</li><li>AI content pipeline</li><li>TTS integration</li><li>Database & JWT auth</li><li>Payments & deployment</li></ul></div>
+            <div class="shot-gallery" aria-label="Скриншоты DreamsFlow">
+              <figure class="shot"><img src="images/apps/dreamsflow/04-cabinet.png" alt="DreamsFlow: кабинет" width="1280" height="800" loading="lazy" /><figcaption>Кабинет AI-тренера</figcaption></figure>
+              <figure class="shot"><img src="images/apps/dreamsflow/03-practice.png" alt="DreamsFlow: практика визуализации" width="1280" height="800" loading="lazy" /><figcaption>Медитации и аффирмации</figcaption></figure>
+              <figure class="shot"><img src="images/apps/dreamsflow/02-diary.png" alt="DreamsFlow: дневник состояния" width="1280" height="800" loading="lazy" /><figcaption>Дневник настроения</figcaption></figure>
+              <figure class="shot"><img src="images/apps/dreamsflow/01-tests.png" alt="DreamsFlow: тесты самопознания" width="1280" height="800" loading="lazy" /><figcaption>Тесты по сферам жизни</figcaption></figure>
+            </div>
+          </article>
+          <article id="astronumer" class="project reveal" data-cats="ai saas mobile" style="--project-accent: #377dff">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">03 / AI · Data · RAG</span><span class="badge-live">Live product</span><a class="project-link" href="https://astro-numer.ru" target="_blank" rel="noopener">astro-numer.ru ↗</a></div>
+              <h2>AstroNumer</h2>
+              <p class="project-tagline">Complex calculations. Intelligent interpretation.</p>
+              <ul class="case-stats"><li>44 методологии</li><li>RAG / FAISS</li><li>Celery + Redis</li><li>PDF · RU/EN</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">Профессиональная платформа персональных расчётов: точные алгоритмы, 44 методологии и AI-интерпретации с опорой на реальные данные. Натальная карта, совместимость, прогнозы, транзиты, ежедневный гороскоп, PDF-отчёты, блог и RU/EN-интерфейс.</p>
+                <ul class="project-features">
+                  <li>44 методологии: астрология, нумерология, Джйотиш, Матрица судьбы и др.</li>
+                  <li>AI-интерпретация расчётов + чат с опорой на реальные данные (RAG · FAISS)</li>
+                  <li>Персональные знания: профиль пользователя для контекста AI</li>
+                  <li>Хиромантия по фото ладони — отдельная CV-модель</li>
+                  <li>Пересечения методологий и мультисистемный синтез</li>
+                  <li>Celery + Redis для фоновых расчётов · Android · Push · YooKassa</li>
                 </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>Канонические алгоритмы вычисляют исходные данные, а RAG связывает ответы модели с результатами расчётов и базой знаний — вместо свободных фантазий LLM.</p></div>
               </div>
-              <div class="fact">
-                <h3>Монетизация</h3>
-                <p>
-                  Freemium: 1 демо-расчёт + 1 демо-сообщение в чате. Подписки/мес:
-                  PRO 299 ₽ · PREMIUM 499 ₽ · HIRO 999 ₽. Пополнение баланса от
-                  199 ₽, сохранённая карта ЮKassa.
-                </p>
-              </div>
-              <p>
-                <a class="btn btn-primary" href="https://astro-numer.ru" target="_blank" rel="noopener"
-                  >Открыть сервис</a
-                >
-              </p>
-            </div>
-          </div>
-
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Соединить точные расчёты по 44 методологиям с AI-чатом и
-                биллингом — так, чтобы ответы опирались на реальные данные,
-                а не на фантазии модели.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                Канонические алгоритмы + RAG на FAISS, персональные знания для
-                контекста, Celery и Redis для тяжёлых расчётов, PDF-отчёты,
-                хиромантия по фото, Android в RuStore.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                Продуктам, где нужны расчёты + объяснимая AI-интерпретация и
-                подписка; контент-платформам и нишевым сервисам с глубиной.
-              </p>
-            </div>
-          </div>
-
-          <div class="shot-gallery shot-gallery--web" aria-label="Скриншоты AstroNumer">
-            <figure class="shot">
-              <img
-                src="images/apps/astronumer/05-methods.png"
-                alt="AstroNumer: выбор методологии"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>44 метода на выбор</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/astronumer/04-chat.png"
-                alt="AstroNumer: AI-чат и расчёт"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Расчёт + AI-интерпретация</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/astronumer/03-jyotish.png"
-                alt="AstroNumer: Джйотиш"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Джйотиш: чат, прогнозы, гочара</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/astronumer/02-knowledge.png"
-                alt="AstroNumer: персональные знания"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Персональные знания для AI</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/astronumer/01-blog.png"
-                alt="AstroNumer: блог"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Блог и SEO-контент</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- SkillsExpert -->
-        <article id="skillsexpert" class="project reveal" style="--project-accent: #d62839">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 04</span>
-              <a class="project-link" href="https://skills-expert.ru" target="_blank" rel="noopener"
-                >skills-expert.ru ↗</a
-              >
-            </div>
-            <h2>SkillsExpert</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                AI-платформа обучения: персональная программа под любой навык
-                (теория → примеры → тесты). Вместо фиксированных курсов —
-                генерация под запрос, уровень и прогресс.
-              </p>
-              <p class="project-concept">
-                Сфера (IT, Data, DevOps, дизайн, маркетинг, менеджмент, финансы
-                или своя) → навык из списка или любой свой → уровень база /
-                продвинутый / эксперт → AI генерирует курс: темы → уроки →
-                итоговая практика.
-              </p>
-              <ul class="project-features">
-                <li>Любой навык on-demand: сфера → навык → уровень → AI-курс</li>
-                <li>Структура урока: теория → практические примеры → тест → итоговая практика</li>
-                <li>Стриминг генерации уроков — контент появляется по мере создания</li>
-                <li>Прогресс по модулям, рейтинг и личный кабинет с историей курсов</li>
-                <li>10+ сфер (IT, Data, DevOps, дизайн, маркетинг…) или своя категория</li>
-                <li>Актуализация контента по сроку жизни технологий в сфере</li>
-                <li>Android в RuStore · авторизация email + MAX</li>
-                <li>3 бесплатные темы → Pro 499 ₽ за полный доступ</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Любой навык on-demand со стримингом уроков и полным циклом
-                  обучения (путь → тесты → рейтинг), плюс актуализация контента по
-                  сроку жизни сфер — не чат и не каталог курсов.
-                </p>
+              <div class="facts">
+                <div class="fact"><h3>Стек</h3><ul class="stack"><li>Flask · Jinja2</li><li>Vanilla JS/CSS</li><li>MySQL · Redis</li><li>Celery</li><li>AI</li><li>RAG · FAISS</li><li>YooKassa</li><li>Object Storage</li><li>Android · Push</li></ul></div>
+                <div class="fact"><h3>Монетизация</h3><p>Freemium: демо-расчёт и демо-чат. PRO 299 ₽ · PREMIUM 499 ₽ · HIRO 999 ₽/мес. Баланс от 199 ₽ и сохранённая карта.</p></div>
+                <p><a class="btn btn-primary" href="https://astro-numer.ru" target="_blank" rel="noopener">Открыть живой сервис ↗</a></p>
               </div>
             </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack">
-                  <li>Flask · Jinja/JS</li>
-                  <li>MySQL / SQLite</li>
-                  <li>AI</li>
-                  <li>ЮKassa</li>
-                  <li>email-auth · MAX</li>
-                  <li>Android</li>
-                  <li>Beget</li>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Соединить точные расчёты с понятной AI-интерпретацией и биллингом — без выдуманных моделью исходных данных.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>44 расчётных метода, RAG на FAISS, персональный контекст, очереди Celery, CV-модель, PDF и два языка.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>Продукты со сложными алгоритмами, объяснимым AI, фоновой обработкой, контентом и подпиской.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & architecture</li><li>Calculation algorithms</li><li>Backend & frontend</li><li>RAG / FAISS integration</li><li>Background tasks & database</li><li>Payments, PDF & deployment</li></ul></div>
+            <div class="shot-gallery" aria-label="Скриншоты AstroNumer">
+              <figure class="shot"><img src="images/apps/astronumer/05-methods.png" alt="AstroNumer: выбор методологии" width="1280" height="800" loading="lazy" /><figcaption>44 метода на выбор</figcaption></figure>
+              <figure class="shot"><img src="images/apps/astronumer/04-chat.png" alt="AstroNumer: AI-чат и расчёт" width="1280" height="800" loading="lazy" /><figcaption>Расчёт + AI-интерпретация</figcaption></figure>
+              <figure class="shot"><img src="images/apps/astronumer/03-jyotish.png" alt="AstroNumer: Джйотиш" width="1280" height="800" loading="lazy" /><figcaption>Джйотиш: чат, прогнозы, гочара</figcaption></figure>
+              <figure class="shot"><img src="images/apps/astronumer/02-knowledge.png" alt="AstroNumer: персональные знания" width="1280" height="800" loading="lazy" /><figcaption>Персональные знания для AI</figcaption></figure>
+              <figure class="shot"><img src="images/apps/astronumer/01-blog.png" alt="AstroNumer: блог" width="1280" height="800" loading="lazy" /><figcaption>Блог и SEO-контент</figcaption></figure>
+            </div>
+          </article>
+          <article id="skillsexpert" class="project reveal" data-cats="ai saas edtech mobile" style="--project-accent: #ff7ad9">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">04 / AI · EdTech</span><span class="badge-live">Live product</span><a class="project-link" href="https://skills-expert.ru" target="_blank" rel="noopener">skills-expert.ru ↗</a></div>
+              <h2>SkillsExpert</h2>
+              <p class="project-tagline">A personal course for any skill. Generated on demand.</p>
+              <ul class="case-stats"><li>10+ сфер</li><li>Streaming AI</li><li>Тесты + рейтинг</li><li>Android</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">AI-платформа обучения: персональная программа под любой навык вместо фиксированного каталога курсов. Сфера → навык из списка или свой → уровень → AI генерирует темы, уроки, тесты и итоговую практику.</p>
+                <ul class="project-features">
+                  <li>Любой навык on-demand: сфера → навык → уровень → AI-курс</li>
+                  <li>Структура урока: теория → практические примеры → тест → итоговая практика</li>
+                  <li>Стриминг генерации уроков — контент появляется по мере создания</li>
+                  <li>Прогресс по модулям, рейтинг и личный кабинет с историей курсов</li>
+                  <li>10+ сфер или собственная категория · актуализация контента</li>
+                  <li>Android в RuStore · авторизация email + MAX · Pro-доступ</li>
                 </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>Полный учебный контур, а не чат: структурированный курс со стримингом, проверка знаний, прогресс и рейтинг сохраняются в личном кабинете.</p></div>
               </div>
-              <div class="fact">
-                <h3>Монетизация</h3>
-                <p>
-                  Freemium: 3 бесплатные темы → Pro 499 ₽ (ЮKassa). В UI —
-                  «в месяц», в оферте — разовый доступ без срока.
-                </p>
-              </div>
-              <p>
-                <a class="btn btn-primary" href="https://skills-expert.ru" target="_blank" rel="noopener"
-                  >Открыть сервис</a
-                >
-              </p>
-            </div>
-          </div>
-
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Курс под любой навык и уровень вместо фиксированного каталога:
-                «хочу X, я в начале» — и программа собирается на лету.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                Сфера → навык → уровень → генерация со стримингом; уроки
-                с теорией, примерами и тестами, прогресс и рейтинг, Pro-доступ
-                через ЮKassa, Android в RuStore.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                EdTech, корпоративному обучению и onboarding-платформам, где
-                нужен контент под запрос, а не «ещё один курс».
-              </p>
-            </div>
-          </div>
-
-          <div class="shot-gallery shot-gallery--web" aria-label="Скриншоты SkillsExpert">
-            <figure class="shot">
-              <img
-                src="images/apps/skillsexpert/04-create.png"
-                alt="SkillsExpert: создание курса с AI"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Сфера → навык → уровень</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/skillsexpert/02-cabinet.png"
-                alt="SkillsExpert: кабинет и курсы"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Кабинет и прогресс курса</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/skillsexpert/01-lesson.png"
-                alt="SkillsExpert: урок теория"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Теория → примеры → тест</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/skillsexpert/03-progress.png"
-                alt="SkillsExpert: прогресс по темам"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Прогресс по модулям</figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- MyNutri -->
-        <article id="mynutri" class="project reveal" style="--project-accent: #e63946">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 05</span>
-              <a class="project-link" href="https://my-nutri.ru" target="_blank" rel="noopener"
-                >my-nutri.ru ↗</a
-              >
-            </div>
-            <h2>MyNutri</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                Цифровой помощник по питанию: план на день с рецептами, КБЖУ и
-                списком покупок с учётом целей, аллергий, заболеваний, предпочтений
-                и личных заметок.
-              </p>
-              <p class="project-concept">
-                Не каталог рецептов, а готовый рацион под конкретного человека:
-                приёмы пищи, блюда, калории/БЖУ, безопасные продукты. База
-                «болезнь ↔ продукт», ИИ-генерация планов и семантический поиск
-                рецептов.
-              </p>
-              <ul class="project-features">
-                <li>План питания на день: приёмы пищи, рецепты, КБЖУ, список покупок</li>
-                <li>Учёт целей, аллергий, заболеваний, диеты и личных предпочтений</li>
-                <li>База «болезнь ↔ продукт» — безопасные и запрещённые продукты</li>
-                <li>AI-генерация рациона + семантический поиск по каталогу рецептов</li>
-                <li>Каталог рецептов с фильтрами, карточка с ингредиентами и ценой</li>
-                <li>Справочник продуктов: витамины, минералы, нутриенты</li>
-                <li>Корзина покупок · цели и задачи · персональные знания и анализы</li>
-                <li>RAG · Redis/Celery · Telegram · Yandex Object Storage · ЮKassa</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Питание + здоровье (болезнь ↔ продукт) + ИИ
-                  (генерация планов и семантический поиск рецептов) в одном сервисе.
-                </p>
+              <div class="facts">
+                <div class="fact"><h3>Стек</h3><ul class="stack"><li>Flask</li><li>Jinja / JS</li><li>MySQL / SQLite</li><li>AI</li><li>Streaming</li><li>YooKassa</li><li>Email · MAX</li><li>Android</li></ul></div>
+                <div class="fact"><h3>Монетизация</h3><p>Freemium: 3 бесплатные темы → Pro 499 ₽ через YooKassa. В оферте — разовый полный доступ без срока.</p></div>
+                <p><a class="btn btn-primary" href="https://skills-expert.ru" target="_blank" rel="noopener">Открыть живой сервис ↗</a></p>
               </div>
             </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Стек</h3>
-                <ul class="stack">
-                  <li>Python 3.9+ · Flask</li>
-                  <li>MySQL 8</li>
-                  <li>HTML/CSS/Vanilla JS · Jinja2</li>
-                  <li>AI</li>
-                  <li>RAG</li>
-                  <li>ЮKassa</li>
-                  <li>Yandex Object Storage</li>
-                  <li>Telegram</li>
-                  <li>Redis / Celery</li>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Курс под конкретный навык и уровень вместо фиксированного каталога: «хочу X, я в начале» — и программа собирается на лету.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>Стриминговая генерация, структура курса и уроков, тестирование, прогресс, рейтинг, платный доступ и Android.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>EdTech, корпоративное обучение и onboarding-платформы с персональным контентом по запросу.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & architecture</li><li>Backend & frontend</li><li>AI streaming integration</li><li>Learning progress system</li><li>Database & payments</li><li>Deployment & Android</li></ul></div>
+            <div class="shot-gallery" aria-label="Скриншоты SkillsExpert">
+              <figure class="shot"><img src="images/apps/skillsexpert/04-create.png" alt="SkillsExpert: создание курса с AI" width="1280" height="800" loading="lazy" /><figcaption>Сфера → навык → уровень</figcaption></figure>
+              <figure class="shot"><img src="images/apps/skillsexpert/02-cabinet.png" alt="SkillsExpert: кабинет и курсы" width="1280" height="800" loading="lazy" /><figcaption>Кабинет и прогресс курса</figcaption></figure>
+              <figure class="shot"><img src="images/apps/skillsexpert/01-lesson.png" alt="SkillsExpert: урок" width="1280" height="800" loading="lazy" /><figcaption>Теория → примеры → тест</figcaption></figure>
+              <figure class="shot"><img src="images/apps/skillsexpert/03-progress.png" alt="SkillsExpert: прогресс по темам" width="1280" height="800" loading="lazy" /><figcaption>Прогресс по модулям</figcaption></figure>
+            </div>
+          </article>
+          <article id="mynutri" class="project reveal" data-cats="ai saas health mobile" style="--project-accent: #47dcc5">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">05 / HealthTech · AI</span><span class="badge-live">Live product</span><a class="project-link" href="https://my-nutri.ru" target="_blank" rel="noopener">my-nutri.ru ↗</a></div>
+              <h2>MyNutri</h2>
+              <p class="project-tagline">Personal nutrition. Built around the individual.</p>
+              <ul class="case-stats"><li>1000+ ограничений</li><li>AI + RAG</li><li>КБЖУ + покупки</li><li>Android</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">Цифровой помощник по питанию: готовый рацион под конкретного человека с рецептами, КБЖУ и списком покупок. Учитывает цели, аллергии, заболевания, диету, вкусы и личные заметки; AI и база «болезнь ↔ продукт» работают вместе.</p>
+                <ul class="project-features">
+                  <li>План питания на день: приёмы пищи, рецепты, КБЖУ, список покупок</li>
+                  <li>База «болезнь ↔ продукт» — безопасные и запрещённые продукты</li>
+                  <li>AI-генерация рациона + семантический поиск по каталогу рецептов</li>
+                  <li>Каталог с фильтрами, карточка рецепта с ингредиентами и ценой</li>
+                  <li>Справочник продуктов: витамины, минералы и нутриенты</li>
+                  <li>Корзина · цели · персональные знания и анализы · рецепт по фото</li>
                 </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>AI не придумывает рацион в отрыве от ограничений: генерация и семантический поиск опираются на структурированные данные о здоровье, продуктах и предпочтениях.</p></div>
               </div>
-              <div class="fact">
-                <h3>Монетизация</h3>
-                <p>ЮKassa: пополнение баланса и оплата услуг / подписки.</p>
+              <div class="facts">
+                <div class="fact"><h3>Стек</h3><ul class="stack"><li>Python · Flask</li><li>MySQL 8</li><li>Jinja2 · Vanilla JS</li><li>AI · RAG</li><li>YooKassa</li><li>Redis / Celery</li><li>Object Storage</li><li>Telegram</li></ul></div>
+                <div class="fact"><h3>Монетизация</h3><p>YooKassa: пополнение баланса и оплата услуг / подписки.</p></div>
+                <p><a class="btn btn-primary" href="https://my-nutri.ru" target="_blank" rel="noopener">Открыть живой сервис ↗</a></p>
               </div>
-              <p>
-                <a class="btn btn-primary" href="https://my-nutri.ru" target="_blank" rel="noopener"
-                  >Открыть сервис</a
-                >
-              </p>
             </div>
-          </div>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Связать питание со здоровьем: рацион должен учитывать болезни, аллергии и вкусы, а не только калории на день.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>База медицинских ограничений, RAG, семантический поиск, генерация планов, фоновые задачи, платежи и Android.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>HealthTech, клиники, нутрициологи и персональные рекомендательные системы со сложными ограничениями.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & architecture</li><li>Backend & frontend</li><li>AI / RAG integration</li><li>Structured nutrition data</li><li>Payments & background tasks</li><li>Deployment & Android</li></ul></div>
+            <div class="shot-gallery" aria-label="Скриншоты MyNutri">
+              <figure class="shot"><img src="images/apps/mynutri/04-plan.png" alt="MyNutri: план питания на день" width="1280" height="800" loading="lazy" /><figcaption>План на день с КБЖУ</figcaption></figure>
+              <figure class="shot"><img src="images/apps/mynutri/05-catalog.png" alt="MyNutri: каталог рецептов" width="1280" height="800" loading="lazy" /><figcaption>Каталог рецептов с фильтрами</figcaption></figure>
+              <figure class="shot"><img src="images/apps/mynutri/03-recipe.png" alt="MyNutri: карточка рецепта" width="1280" height="800" loading="lazy" /><figcaption>Ингредиенты и стоимость</figcaption></figure>
+              <figure class="shot"><img src="images/apps/mynutri/07-cart.png" alt="MyNutri: корзина покупок" width="1280" height="800" loading="lazy" /><figcaption>Корзина покупок</figcaption></figure>
+              <figure class="shot"><img src="images/apps/mynutri/01-preferences.png" alt="MyNutri: пищевые предпочтения" width="1280" height="800" loading="lazy" /><figcaption>Диета, вкусы, аллергии</figcaption></figure>
+              <figure class="shot"><img src="images/apps/mynutri/09-knowledge.png" alt="MyNutri: персональные знания" width="1280" height="800" loading="lazy" /><figcaption>Персональные знания и анализы</figcaption></figure>
+            </div>
+          </article>
+          <article id="fixiki" class="project reveal" data-cats="edtech" style="--project-accent: #f0abfc">
+            <div class="project-top">
+              <div class="project-meta"><span class="project-index">06 / EdTech · Kids</span><span class="mini-note">Демо по запросу</span></div>
+              <h2>Фиксики</h2>
+              <p class="project-tagline">Семь направлений обучения в одном игровом контуре.</p>
+              <ul class="case-stats"><li>7 направлений</li><li>Игровые уроки</li><li>Тренажёры</li><li>Кабинет родителя</li></ul>
+              <div class="project-accent" aria-hidden="true"></div>
+            </div>
+            <div class="project-grid">
+              <div>
+                <p class="project-concept">Детская образовательная игра с героями «Фиксиков»: чтение, письмо, математика, английский, звукопроизношение, смекалка и IQ. Короткие уроки, тренировки на скорость и словарный тренажёр — а родитель видит конкретную картину прогресса, а не абстрактные баллы.</p>
+                <ul class="project-features">
+                  <li>Семь направлений: чтение, письмо, математика, английский и другие</li>
+                  <li>Уроки с заданиями и проверкой ответа — ребёнок занимается сам</li>
+                  <li>Тренировки скорости: «Быстро читай», «Быстро считай», «Считалка»</li>
+                  <li>Уровень математики: задания подбираются под текущий уровень</li>
+                  <li>Словарный тренажёр со статусами «знает / учит / ещё не учил»</li>
+                  <li>Кабинет родителя: последние уроки, ошибки и выученные слова</li>
+                </ul>
+                <div class="feature-callout"><strong>Ключевое решение</strong><p>Связный контур «урок → тренировка → ошибки → повтор»: родитель видит задания, на которых ребёнок спотыкается, и конкретные освоенные навыки.</p></div>
+              </div>
+              <div class="facts">
+                <div class="fact"><h3>Направления</h3><p>Чтение, письмо, математика, английский, звукопроизношение, смекалка, IQ.</p></div>
+                <div class="fact"><h3>Механики</h3><p>Уроки, тренировки скорости, адаптивный уровень математики и словарный тренажёр.</p></div>
+                <div class="fact"><h3>Доступ</h3><p>По запросу: покажу игру и кабинет родителя на созвоне.</p></div>
+                <p><a class="btn btn-ghost" href="https://t.me/glaff23" target="_blank" rel="noopener">Запросить демонстрацию ↗</a></p>
+              </div>
+            </div>
+            <div class="case-row">
+              <div class="case-item"><h3>Проблема</h3><p>Собрать в одну игру то, что обычно разбросано по тетрадям и приложениям, и дать родителю понятную картину прогресса.</p></div>
+              <div class="case-item"><h3>Инженерия</h3><p>Игровые сценарии, проверка ответов, адаптивные задания, статусы слов и родительская аналитика по ошибкам.</p></div>
+              <div class="case-item"><h3>Опыт для новых задач</h3><p>Детский EdTech, лицензионные персонажи, онлайн-школы и обучающие продукты с родительским контуром.</p></div>
+            </div>
+            <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & learning loop</li><li>Game mechanics</li><li>Backend & frontend</li><li>Adaptive exercises</li><li>Parent dashboard</li><li>Testing & implementation</li></ul></div>
+          </article>
+        </section>
 
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Связать питание со здоровьем: рацион должен учитывать болезни,
-                аллергии и вкусы, а не только «калории на день».
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                План на день с КБЖУ и списком покупок, база «болезнь ↔ продукт»,
-                RAG и семантический поиск рецептов, рецепт по фото,
-                PDF-корзина, Android в RuStore.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                HealthTech-сервисам и клиникам, нутрициологам, фитнес-приложениям
-                — там, где общий каталог рецептов не работает.
-              </p>
-            </div>
-          </div>
-
-          <div class="shot-gallery shot-gallery--web" aria-label="Скриншоты MyNutri">
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/04-plan.png"
-                alt="MyNutri: план питания на день"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>План на день с КБЖУ</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/05-catalog.png"
-                alt="MyNutri: каталог рецептов"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Каталог рецептов с фильтрами</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/03-recipe.png"
-                alt="MyNutri: карточка рецепта"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Рецепт с ингредиентами и ценой</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/06-product.png"
-                alt="MyNutri: продукт и нутриенты"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Продукт: витамины и минералы</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/07-cart.png"
-                alt="MyNutri: корзина покупок"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Корзина покупок</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/01-preferences.png"
-                alt="MyNutri: пищевые предпочтения"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Диета, вкусы, аллергии</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/08-goals.png"
-                alt="MyNutri: цели и задачи"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Цели и задачи</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/09-knowledge.png"
-                alt="MyNutri: персональные знания"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Персональные знания и анализы</figcaption>
-            </figure>
-            <figure class="shot">
-              <img
-                src="images/apps/mynutri/02-settings.png"
-                alt="MyNutri: настройки профиля"
-                width="1280"
-                height="800"
-                loading="lazy"
-              />
-              <figcaption>Профиль и персональные данные</figcaption>
-            </figure>
-          </div>
-        </article>
-        <!-- Фиксики -->
-        <article id="fixiki" class="project reveal" style="--project-accent: #c2185b">
-          <div class="project-top">
-            <div class="project-meta">
-              <span class="project-index">Проект 06</span>
-            </div>
-            <h2>Фиксики</h2>
-            <div class="project-accent" aria-hidden="true"></div>
-          </div>
-          <div class="project-grid">
-            <div>
-              <p class="project-concept">
-                Детская образовательная игра с героями «Фиксиков»: чтение,
-                письмо, математика, английский, звукопроизношение, смекалка и IQ
-                в одном игровом контуре. Короткие уроки, тренировки на скорость
-                и словарный тренажёр — а у родителя картина прогресса, а не
-                абстрактные баллы.
-              </p>
-              <ul class="project-features">
-                <li>Семь направлений: чтение, письмо, математика, английский, звукопроизношение, смекалка, IQ</li>
-                <li>Уроки с заданиями и проверкой ответа — ребёнок занимается сам</li>
-                <li>Тренировки скорости: «Быстро читай», «Быстро считай», «Считалка»</li>
-                <li>Уровень математики: задания подбираются под текущий уровень</li>
-                <li>Словарный тренажёр: слова со статусами «знает / учит / ещё не учил»</li>
-                <li>Кабинет родителя: последние уроки, ошибки по заданиям, выученные слова</li>
-                <li>Игровой формат с героями «Фиксиков»: короткие задания и награды за прогресс</li>
-              </ul>
-              <div class="feature-callout">
-                <strong>Фишка</strong>
-                <p>
-                  Не набор разрозненных мини-игр, а связный контур «урок →
-                  тренировка → ошибки → повтор»: родитель видит конкретные
-                  задания, на которых ребёнок спотыкается, и слова, которые уже
-                  выучены.
-                </p>
-              </div>
-            </div>
-            <div class="facts">
-              <div class="fact">
-                <h3>Направления</h3>
-                <p>
-                  Чтение, письмо, математика, английский, звукопроизношение,
-                  смекалка, IQ.
-                </p>
-              </div>
-              <div class="fact">
-                <h3>Механики</h3>
-                <p>
-                  Уроки, тренировки на скорость чтения и счёта, уровень
-                  математики, словарный тренажёр.
-                </p>
-              </div>
-              <div class="fact">
-                <h3>Родителю</h3>
-                <p>
-                  Последние уроки, ошибки по заданиям, выученные слова и общий
-                  прогресс ребёнка.
-                </p>
-              </div>
-              <div class="fact">
-                <h3>Доступ</h3>
-                <p>
-                  По запросу: покажу игру и кабинет родителя на созвоне.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="case-row">
-            <div class="case-item">
-              <h3>Задача</h3>
-              <p>
-                Собрать в одну игру то, что обычно разбросано по тетрадям и
-                приложениям: чтение, письмо, счёт, английский,
-                звукопроизношение, логику и IQ — и дать родителю понятную
-                картину вместо абстрактных баллов.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Решение</h3>
-              <p>
-                Короткие уроки по семи направлениям с проверкой ответа,
-                тренировки скорости чтения и счёта, словарный тренажёр и кабинет
-                родителя: последние уроки, ошибки по заданиям, выученные слова.
-              </p>
-            </div>
-            <div class="case-item">
-              <h3>Кому подойдёт</h3>
-              <p>
-                EdTech-командам и детским издательствам, брендам с лицензией на
-                персонажей, онлайн-школам — игра с уроками и родительской
-                аналитикой.
-              </p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Ещё продукты экосистемы -->
-        <section class="more-products" aria-labelledby="more-products-heading">
+        <section class="more-products" data-filter-section aria-labelledby="more-products-heading">
           <div class="section-head reveal">
-            <p class="eyebrow">Экосистема</p>
-            <h2 id="more-products-heading">Ещё продукты</h2>
-            <p>
-              Кроме флагманов — семь работающих продуктов: хиромантия с ИИ,
-              занятия для детей, кросспостинг и ролики, тренажёр слов, ассистент
-              на локальной модели, сайт «Экотек» и автоматизация чеков НПД.
-            </p>
+            <p class="eyebrow">More experiments. More products. More possibilities.</p>
+            <h2 id="more-products-heading">Ещё семь продуктов экосистемы</h2>
+            <p>Коммерческие сервисы, внутренние инструменты и автоматизация — каждый тип обозначен честно.</p>
           </div>
-
           <div class="mini-grid">
-            <article class="mini-card reveal" style="--project-accent: #c4102e">
-              <div class="mini-head">
-                <h3>Hyro</h3>
-                <span class="mini-kind">Хиромантия · веб + Android</span>
-              </div>
-              <p class="mini-desc">
-                Хиромантия онлайн с ИИ: по фото ладони строится карта линий и
-                холмов, дальше — тематический ИИ-разбор и чат с хиромантом.
-                Одна кодовая база на веб и Android.
-              </p>
-              <ul class="mini-facts">
-                <li>Компьютерный анализ отпечатка ладони по фото — до 8 кадров</li>
-                <li>ИИ-чат: вопросы о линиях, знаках и ситуациях своими словами</li>
-                <li>Учебные материалы: виды рук, линии, символы, пальцы, ногти, холмы</li>
-                <li>Монетизация: 199 ₽ разбор · 399 ₽ неделя · 999 ₽/мес подписка</li>
-              </ul>
-              <ul class="stack">
-                <li>Хиромантия</li>
-                <li>ИИ-разбор</li>
-                <li>Android (TWA)</li>
-              </ul>
-              <a class="mini-link" href="https://hyro.website" target="_blank" rel="noopener"
-                >hyro.website ↗</a
-              >
+            <article class="mini-card reveal" data-cats="ai mobile" style="--project-accent: #815cff">
+              <div class="mini-head"><h3>Hyro</h3><span class="mini-kind">AI · Computer Vision · Android</span></div>
+              <p class="mini-desc">Хиромантия онлайн с AI: по фото ладони строится карта линий и холмов, затем доступны тематический разбор и чат.</p>
+              <ul class="mini-facts"><li>Компьютерный анализ ладони по фото — до 8 кадров</li><li>AI-чат и учебные материалы по хиромантии</li><li>199 ₽ разбор · 399 ₽ неделя · 999 ₽/мес</li></ul>
+              <ul class="stack"><li>Computer Vision</li><li>AI</li><li>Android TWA</li></ul>
+              <a class="mini-link" href="https://hyro.website" target="_blank" rel="noopener">hyro.website ↗</a>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #a30e26">
-              <div class="mini-head">
-                <h3>Kid Plan</h3>
-                <span class="mini-kind">Развитие и здоровье · веб + Android</span>
-              </div>
-              <p class="mini-desc">
-                Ежедневные игровые задания и занятия для здоровья и развития
-                ребёнка: речь, моторика, эмоции. Подбираются под возраст,
-                особенности и цели — короткими играми на каждый день.
-              </p>
-              <ul class="mini-facts">
-                <li>ИИ собирает недельный план занятий: речь, моторика, эмоции</li>
-                <li>Задания с учётом возраста, особенностей развития и целей ребёнка</li>
-                <li>Профили детей, прогресс и push-напоминания о занятиях</li>
-                <li>Старт бесплатно, далее 299 ₽/мес · Android-версия и свой домен</li>
-              </ul>
-              <ul class="stack">
-                <li>Next.js</li>
-                <li>Prisma</li>
-                <li>Android (TWA)</li>
-              </ul>
-              <a class="mini-link" href="https://kid-plan.ru" target="_blank" rel="noopener"
-                >kid-plan.ru ↗</a
-              >
+            <article class="mini-card reveal" data-cats="ai edtech health mobile" style="--project-accent: #a78bfa">
+              <div class="mini-head"><h3>Kid Plan</h3><span class="mini-kind">EdTech · Personalization · Android</span></div>
+              <p class="mini-desc">Ежедневные игровые задания для развития ребёнка: речь, моторика и эмоции с учётом возраста, особенностей и целей.</p>
+              <ul class="mini-facts"><li>AI собирает недельный план занятий</li><li>Профили детей, прогресс и push-напоминания</li><li>Старт бесплатно, далее 299 ₽/мес</li></ul>
+              <ul class="stack"><li>Next.js</li><li>Prisma</li><li>Android TWA</li></ul>
+              <a class="mini-link" href="https://kid-plan.ru" target="_blank" rel="noopener">kid-plan.ru ↗</a>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #8e0b20">
-              <div class="mini-head">
-                <h3>Study</h3>
-                <span class="mini-kind">Тренажёр слов</span>
-              </div>
-              <p class="mini-desc">
-                Сервис изучения слов с собственным API и сервером — не только
-                фронтенд. Деплой на Vercel, открытое демо.
-              </p>
-              <ul class="mini-facts">
-                <li>Свой API и сервер, а не «страница без бэкенда»</li>
-                <li>Тренажёр запоминания лексики с проверкой ответов</li>
-                <li>Живое демо на Vercel — можно потрогать</li>
-              </ul>
-              <ul class="stack">
-                <li>Свой API</li>
-                <li>Свой сервер</li>
-                <li>Vercel</li>
-              </ul>
-              <a
-                class="mini-link"
-                href="https://study-fixik-open.vercel.app"
-                target="_blank"
-                rel="noopener"
-                >открыть демо ↗</a
-              >
+            <article class="mini-card reveal" data-cats="edtech" style="--project-accent: #377dff">
+              <div class="mini-head"><h3>Study</h3><span class="mini-kind">Learning · Own API</span></div>
+              <p class="mini-desc">Тренажёр запоминания слов с собственным API и сервером — полноценная клиент-серверная разработка, а не только интерфейс.</p>
+              <ul class="mini-facts"><li>Свой API и серверная логика</li><li>Тренажёр лексики с проверкой ответов</li><li>Открытое демо на Vercel</li></ul>
+              <ul class="stack"><li>Свой API</li><li>Сервер</li><li>Vercel</li></ul>
+              <a class="mini-link" href="https://study-fixik-open.vercel.app" target="_blank" rel="noopener">Открыть живое демо ↗</a>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #d62839">
-              <div class="mini-head">
-                <h3>SocialCross</h3>
-                <span class="mini-kind">Кросспостинг и ролики · веб</span>
-              </div>
-              <p class="mini-desc">
-                Публикация в VK, Telegram, MAX, YouTube, Instagram, Facebook,
-                «Дзен» и на свой сайт из одного окна: посты и ролики,
-                хештег-наборы, субтитры, озвучка и очередь по расписанию.
-              </p>
-              <ul class="mini-facts">
-                <li>8 каналов: VK, Telegram, MAX, YouTube, Instagram, Facebook, «Дзен» и свой сайт</li>
-                <li>Слайдшоу: до 20 медиа + музыка, озвучка, субтитры, анимация — ролик собирается в сервисе</li>
-                <li>До 2 аккаунтов на площадку, токены шифруются локально</li>
-                <li>Очередь по расписанию, проверка ошибок перед публикацией и статистика</li>
-              </ul>
-              <ul class="stack">
-                <li>Next.js</li>
-                <li>Prisma</li>
-                <li>OAuth площадок</li>
-              </ul>
-              <span class="mini-note">по запросу</span>
+            <article class="mini-card reveal" data-cats="saas automation" style="--project-accent: #ff7ad9">
+              <div class="mini-head"><h3>SocialCross</h3><span class="mini-kind">Automation · 8 каналов</span></div>
+              <p class="mini-desc">Публикация постов и роликов в VK, Telegram, MAX, YouTube, Instagram, Facebook, «Дзен» и на свой сайт из одного окна.</p>
+              <ul class="mini-facts"><li>До 20 медиа, музыка, озвучка, субтитры и анимация</li><li>Очередь по расписанию, проверка ошибок и статистика</li><li>OAuth, до 2 аккаунтов на площадку, локальное шифрование токенов</li></ul>
+              <ul class="stack"><li>Next.js</li><li>Prisma</li><li>OAuth</li></ul>
+              <span class="mini-note">Внутренний продукт · по запросу</span>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #9f1239">
-              <div class="mini-head">
-                <h3>BusinessHelp</h3>
-                <span class="mini-kind">ИИ для бизнеса · локальная модель</span>
-              </div>
-              <p class="mini-desc">
-                Ассистент для бизнес-задач на локальной ИИ (Ollama): данные не
-                уходят в облако, работа без внешних API.
-              </p>
-              <ul class="mini-facts">
-                <li>Локальная модель через Ollama — без внешних API</li>
-                <li>Данные не покидают ваш контур</li>
-                <li>Вариант для задач с чувствительной информацией</li>
-              </ul>
-              <ul class="stack">
-                <li>Next.js</li>
-                <li>Ollama</li>
-                <li>Локальная LLM</li>
-              </ul>
-              <span class="mini-note">по запросу</span>
+            <article class="mini-card reveal" data-cats="ai saas automation" style="--project-accent: #47dcc5">
+              <div class="mini-head"><h3>BusinessHelp</h3><span class="mini-kind">Local AI · Ollama</span></div>
+              <p class="mini-desc">Ассистент для бизнес-задач на локальной AI-модели: данные не уходят в облако, работа возможна без внешних API.</p>
+              <ul class="mini-facts"><li>Локальная модель через Ollama</li><li>Данные остаются в контуре пользователя</li><li>Подходит для задач с чувствительной информацией</li></ul>
+              <ul class="stack"><li>Next.js</li><li>Ollama</li><li>Локальная LLM</li></ul>
+              <span class="mini-note">B2B-решение · по запросу</span>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #b00500">
-              <div class="mini-head">
-                <h3>Экотек</h3>
-                <span class="mini-kind">Сайт организации</span>
-              </div>
-              <p class="mini-desc">
-                Сайт организации «Экотек»: структура страниц, SEO-метаданные,
-                фавиконки — и генерация сборок.
-              </p>
-              <ul class="mini-facts">
-                <li>Многостраничный сайт организации</li>
-                <li>SEO-структура: заголовки, метаданные, sitemap</li>
-                <li>Автогенерация сборок и набора favicon</li>
-              </ul>
-              <ul class="stack">
-                <li>Сайт</li>
-                <li>SEO</li>
-                <li>Автогенерация</li>
-              </ul>
-              <span class="mini-note">по запросу</span>
+            <article class="mini-card reveal" data-cats="" style="--project-accent: #60a5fa">
+              <div class="mini-head"><h3>Экотек</h3><span class="mini-kind">Corporate website · SEO</span></div>
+              <p class="mini-desc">Многостраничный сайт организации: структура страниц, SEO-метаданные, sitemap, фавиконки и генерация сборок.</p>
+              <ul class="mini-facts"><li>SEO-структура: заголовки, метаданные и sitemap</li><li>Автогенерация сборок и набора favicon</li><li>Готовая структура корпоративного сайта</li></ul>
+              <ul class="stack"><li>Website</li><li>SEO</li><li>Автогенерация</li></ul>
+              <span class="mini-note">Сайт организации · по запросу</span>
             </article>
-
-            <article class="mini-card reveal" style="--project-accent: #6f0b18">
-              <div class="mini-head">
-                <h3>Чеки НПД на автопилоте</h3>
-                <span class="mini-kind">Автоматизация отчётности</span>
-              </div>
-              <p class="mini-desc">
-                Автогенерация чеков самозанятого через API «Мой налог» по
-                расписанию (Windows-задача): отчётность закрывается сама.
-              </p>
-              <ul class="mini-facts">
-                <li>Чеки уходят в «Мой налог» по расписанию</li>
-                <li>Работает как Windows-задача — без ручного запуска</li>
-                <li>Отчётность не копится: рутина самозанятого закрыта</li>
-              </ul>
-              <ul class="stack">
-                <li>Python</li>
-                <li>API «Мой налог»</li>
-                <li>Планировщик</li>
-              </ul>
-              <span class="mini-note">внутренний инструмент</span>
+            <article class="mini-card reveal" data-cats="automation" style="--project-accent: #94a3b8">
+              <div class="mini-head"><h3>Чеки НПД на автопилоте</h3><span class="mini-kind">Automation · API «Мой налог»</span></div>
+              <p class="mini-desc">Автогенерация чеков самозанятого через API «Мой налог» по расписанию: отчётность закрывается без ручных действий.</p>
+              <ul class="mini-facts"><li>Чеки отправляются в «Мой налог» по расписанию</li><li>Запуск как Windows-задача без ручного контроля</li><li>Рутинная отчётность полностью автоматизирована</li></ul>
+              <ul class="stack"><li>Python</li><li>API «Мой налог»</li><li>Планировщик</li></ul>
+              <span class="mini-note">Внутренний инструмент</span>
             </article>
           </div>
-
-          <p class="mini-footnote reveal">
-            Плюс внутренние инструменты, которые не вынесены в каталог: утилита
-            очистки памяти Windows на PowerShell, скрипты автоматизации и этот
-            сайт-портфолио. Не «кейсы для клиента», но показывают подход:
-            рутину — на автопилот. Подробнее о процессе и стеке —
-            <a href="about.html">на странице «Обо мне»</a>.
-          </p>
+          <p class="mini-footnote reveal">Также в экосистеме: утилита очистки памяти Windows на PowerShell, скрипты автоматизации и этот сайт-портфолио. Они не выдаются за коммерческие кейсы, но показывают подход: рутину — на автопилот. <a href="about.html">Подробнее о процессе и стеке →</a></p>
         </section>
 
         <div class="cta-wrap reveal">
           <div class="cta-band">
+            <p class="eyebrow">From concept to launch</p>
             <h2>Нужен похожий продукт?</h2>
-            <p>
-              Расскажите, что должно работать и как вы зарабатываете, — предложу
-              механику, план первой версии и смету. Сложное приложение можно
-              начать с прототипа за пару дней.
-            </p>
+            <p>Расскажите, что должно работать и как вы зарабатываете, — предложу механику, план первой версии и смету. Без обещаний «MVP за два дня»: сначала задача, затем реалистичные сроки и прозрачные договорённости.</p>
             <div class="cta-row">
-              <a class="btn btn-primary" href="https://t.me/glaff23" target="_blank" rel="noopener">Написать в Telegram</a>
-              <a class="btn btn-ghost" href="mailto:budkina.anna@gmail.com">budkina.anna@gmail.com</a>
+              <a class="btn btn-primary" href="https://t.me/glaff23" target="_blank" rel="noopener">Обсудить проект в Telegram</a>
+              <a class="btn btn-ghost" href="mailto:budkina.anna@gmail.com">Написать на email</a>
             </div>
-            <p class="cta-note">
-              Про процесс, стек и принципы — <a href="about.html">на странице «Обо мне»</a>.
-            </p>
+            <p class="cta-note">Работаю официально: самозанятость, договор и чеки. <a href="about.html">Как устроен процесс →</a></p>
           </div>
         </div>
       </div>
@@ -1126,11 +381,11 @@
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <span>BAA · сложные приложения</span>
+        <span>BAA · Vibe Coder. AI Product Maker. Independent Developer.</span>
         <nav class="footer-contacts" aria-label="Контакты">
           <a href="https://t.me/glaff23" target="_blank" rel="noopener">Telegram @glaff23</a>
           <a href="mailto:budkina.anna@gmail.com">budkina.anna@gmail.com</a>
-          <a href="services.html">Веб-сервисы →</a>
+          <a href="services.html">36 веб-сервисов →</a>
         </nav>
       </div>
     </footer>

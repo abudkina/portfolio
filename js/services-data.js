@@ -1,9 +1,9 @@
-﻿/** Каталог веб-сервисов (демо: abudkina.github.io) */
+/** Каталог веб-сервисов (демо: abudkina.github.io) */
 window.SERVICES = [
   {
     group: "ai",
     groupTitle: "AI-продукты и каталоги",
-    accent: "#9f1239",
+    accent: "#815cff",
     items: [
       {
         title: "AstroNumer Love",
@@ -95,7 +95,7 @@ window.SERVICES = [
   {
     group: "b2b",
     groupTitle: "B2B и Micro-SaaS",
-    accent: "#c4102e",
+    accent: "#377dff",
     items: [
       {
         title: "SaaS Revenue & Equity Simulator",
@@ -309,7 +309,7 @@ window.SERVICES = [
   {
     group: "devtools",
     groupTitle: "DevTools и данные",
-    accent: "#a30e26",
+    accent: "#47dcc5",
     items: [
       {
         title: "Размытие номеров",
@@ -498,7 +498,7 @@ window.SERVICES = [
   {
     group: "viral",
     groupTitle: "Виральные генераторы и контент",
-    accent: "#8e0b20",
+    accent: "#ff7ad9",
     items: [
       {
         title: "LoveStory Page",
@@ -725,7 +725,7 @@ window.SERVICES = [
   {
     group: "interactive",
     groupTitle: "Canvas, Audio и интерактив",
-    accent: "#d62839",
+    accent: "#60a5fa",
     items: [
       {
         title: "Scrollytelling Data Story",
