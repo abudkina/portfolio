@@ -59,14 +59,12 @@
       .join("");
     const controls = many
       ? `<div class="svc-slider-bar">
-      <button type="button" class="svc-nav" data-dir="-1" aria-label="Предыдущий скриншот">‹</button>
       <div class="svc-dots">${slides
         .map(
           (_, i) =>
             `<button type="button" class="svc-dot${i === 0 ? " is-active" : ""}" data-slide="${i}" aria-label="Скриншот ${i + 1}"></button>`
         )
         .join("")}</div>
-      <button type="button" class="svc-nav" data-dir="1" aria-label="Следующий скриншот">›</button>
     </div>`
       : "";
     return `<div class="svc-slider${many ? "" : " is-single"}" data-slider>
