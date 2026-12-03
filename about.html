@@ -6,7 +6,7 @@
     <title>Обо мне — Будкина Анна (BAA)</title>
     <meta
       name="description"
-      content="Независимый разработчик: многолетний опыт в IT, 12 продуктов, процесс работы, стек и задачи."
+      content="Независимый разработчик: многолетний опыт в IT, 13 продуктов, инженерная экспертиза, процесс работы, стек и задачи."
     />
     <meta name="theme-color" content="#090b14" />
     <meta name="author" content="Будкина Анна (BAA)" />
@@ -46,7 +46,7 @@
         <p class="eyebrow reveal">Будкина Анна · BAA</p>
         <h1 class="reveal reveal-delay-1">Независимый разработчик цифровых продуктов</h1>
         <p class="reveal reveal-delay-2">
-          Многолетний бэкграунд в IT. За последний год — 12 собственных
+          Многолетний бэкграунд в IT. За последний год — 13 собственных
           продуктов, запущенных соло: от идеи и прототипа до платежей, деплоя
           и Android-версий в RuStore.
         </p>
@@ -87,6 +87,103 @@
               Работаю официально: самозанятость, договор, чеки через «Мой налог»,
               приём платежей ЮKassa.
             </p>
+          </div>
+          <div class="about-grid">
+            <div class="fact">
+              <h3>QA и тест-автоматизация · 2016–2018</h3>
+              <p>
+                Проверка веб-продуктов и автотесты. Отсюда привычка, которая
+                осталась в каждом своём продукте: сначала сценарий и проверка,
+                потом релиз.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>Backend Engineer · Altenar · 2018–2024</h3>
+              <p>
+                Бэкенд в международной продуктовой команде: данные, расчёты,
+                интеграции и требования к стабильности под нагрузкой.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>AI Product Builder · 2025 — н.в.</h3>
+              <p>
+                13 продуктов полного цикла: гипотеза, прототип, архитектура,
+                код, платежи, деплой и публикация в RuStore.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="about-section reveal" aria-labelledby="expertise-heading">
+          <div class="section-head">
+            <p class="eyebrow">Экспертиза</p>
+            <h2 id="expertise-heading">Инженерная и продуктовая экспертиза</h2>
+            <p>
+              Слои, которые закрываю сама: от модели данных и AI-пайплайна до
+              оплаты и релиза. Всё перечисленное — из работающих проектов, а не
+              из списка «знаю».
+            </p>
+          </div>
+          <div class="about-grid">
+            <div class="fact">
+              <h3>Архитектура и production</h3>
+              <p>
+                Проектирование систем с нуля: модели данных от 12 до 95 таблиц,
+                асинхронный backend (FastAPI + SQLAlchemy), миграции Alembic,
+                Docker Compose с healthcheck (PostgreSQL + pgvector), деплой через
+                Passenger/WSGI и на Vercel, логирование с ротацией,
+                /health-эндпоинт и контроль расходов на LLM.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>Applied AI и оркестрация LLM</h3>
+              <p>
+                RAG на Sentence Transformers + FAISS и на pgvector, гибридный
+                поиск (вектор + ключевые слова), маршрутизация между OpenAI,
+                Gemini, DeepSeek, Anthropic Claude и локальной Ollama.
+                Мультиагентные пайплайны: пять уровней агентов поддержки, детектор
+                инцидентов и контроль качества ответов.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>Голос и компьютерное зрение</h3>
+              <p>
+                TTS с клонированием голоса (XTTS v2 локально), серверная озвучка
+                с пулом плееров и офлайн-кэшем, Web Speech и распознавание речи.
+                CV: MediaPipe + OpenCV + rembg для разметки изображения,
+                ONNX-модели в браузере (WASM, Web Workers) — данные не покидают
+                устройство.
+              </p>
+            </div>
+          </div>
+          <div class="about-grid">
+            <div class="fact">
+              <h3>Данные и производительность</h3>
+              <p>
+                Справочники и медицинские правила в реляционной модели,
+                кэширование тяжёлых расчётов (Redis + Flask-Caching), фоновые
+                задачи на Celery, асинхронный доступ к БД, идемпотентные операции
+                с платежами.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>Монетизация и биллинг</h3>
+              <p>
+                Полный цикл на YooKassa API: счета и вебхуки, сверка «зависших»
+                платежей по расписанию, подписки и сохранённые карты, баланс и
+                пакеты кредитов, чеки НПД через «Мой налог». Разграничение
+                доступа: RBAC по ролям, JWT + TOTP 2FA.
+              </p>
+            </div>
+            <div class="fact">
+              <h3>Продукт, качество и рост</h3>
+              <p>
+                CustDev и проверка гипотез, сценарии и границы первой версии.
+                Продвижение: Яндекс.Метрика, кампании в Яндекс.Директе, запуски
+                на Product Hunt, SEO-инфраструктура (sitemap, hreflang,
+                посадочные и методологические страницы). Тесты: pytest + respx,
+                smoke-сценарии, Playwright e2e.
+              </p>
+            </div>
           </div>
         </section>
         <section class="about-section reveal" aria-labelledby="process-heading">
@@ -171,6 +268,7 @@
                 <li>Python</li>
                 <li>Flask</li>
                 <li>FastAPI</li>
+                <li>SQLAlchemy 2.0 async</li>
                 <li>Node.js</li>
                 <li>REST API</li>
               </ul>
@@ -180,9 +278,10 @@
               <ul class="stack about-tags">
                 <li>MySQL</li>
                 <li>PostgreSQL</li>
+                <li>pgvector · эмбеддинги</li>
                 <li>SQLite</li>
                 <li>Redis</li>
-                <li>Prisma · миграции</li>
+                <li>Prisma · Alembic · миграции</li>
               </ul>
             </div>
           </div>
@@ -190,17 +289,19 @@
             <div class="fact">
               <h3>AI и LLM</h3>
               <ul class="stack about-tags">
-                <li>GPT · Claude · DeepSeek</li>
+                <li>GPT · Claude · Gemini · DeepSeek</li>
                 <li>Ollama (локальные модели)</li>
-                <li>RAG · FAISS</li>
-                <li>TTS / STT</li>
-                <li>Распознавание по фото</li>
+                <li>RAG · FAISS · pgvector</li>
+                <li>Мультиагентные пайплайны</li>
+                <li>TTS / STT · клон голоса (XTTS)</li>
+                <li>CV: MediaPipe · OpenCV · ONNX</li>
               </ul>
             </div>
             <div class="fact">
               <h3>Платежи и документы</h3>
               <ul class="stack about-tags">
-                <li>ЮKassa: подписки, чеки</li>
+                <li>ЮKassa: подписки, вебхуки</li>
+                <li>Сохранённые карты</li>
                 <li>API «Мой налог»</li>
                 <li>PDF-отчёты</li>
                 <li>Email · SMTP</li>
@@ -230,6 +331,8 @@
             <div class="fact">
               <h3>Инфраструктура</h3>
               <ul class="stack about-tags">
+                <li>Docker Compose · healthcheck</li>
+                <li>Passenger / WSGI</li>
                 <li>Vercel</li>
                 <li>Beget</li>
                 <li>Yandex Object Storage</li>
@@ -243,6 +346,7 @@
                 <li>Мокапы и цитаты</li>
                 <li>Favicon · OG · метаданные</li>
                 <li>SEO-структура страниц</li>
+                <li>Яндекс.Директ · Product Hunt</li>
               </ul>
             </div>
           </div>
@@ -288,7 +392,7 @@
           </div>
           <div class="stat-grid">
             <div class="stat">
-              <strong>12</strong>
+              <strong>13</strong>
               <span>продуктов в проде, запущены соло</span>
             </div>
             <div class="stat">
@@ -297,7 +401,7 @@
             </div>
             <div class="stat">
               <strong>7</strong>
-              <span>Android-приложений (TWA и Capacitor)</span>
+              <span>Android-приложений, все в RuStore</span>
             </div>
             <div class="stat">
               <strong>100</strong>

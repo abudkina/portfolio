@@ -817,6 +817,13 @@ h4 {
   text-underline-offset: 0.25em;
 }
 
+.mini-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  margin-top: auto;
+}
+
 /* ——— Capabilities ——— */
 .cap-grid {
   display: grid;
@@ -3127,10 +3134,10 @@ body.lightbox-open {
   margin: 0.15rem auto 0.35rem;
   border-radius: 50%;
   background: conic-gradient(
-    #815cff 0 66.7%,
-    #377dff 66.7% 75%,
-    #47dcc5 75% 91.7%,
-    #ff7ad9 91.7% 100%
+    #815cff 0 69.2%,
+    #377dff 69.2% 76.9%,
+    #47dcc5 76.9% 92.3%,
+    #ff7ad9 92.3% 100%
   );
 }
 
