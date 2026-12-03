@@ -2981,6 +2981,16 @@ body.lightbox-open {
   color: var(--muted);
 }
 
+/* Подпись периода под показателями */
+.dash-kpis-note {
+  grid-column: 2;
+  margin: 0.15rem 0 0;
+  text-align: right;
+  font-size: 0.76rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
 .dash-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -3321,6 +3331,11 @@ body.lightbox-open {
   .dash-head {
     grid-template-columns: 1fr;
     align-items: start;
+  }
+
+  .dash-kpis-note {
+    grid-column: 1;
+    text-align: left;
   }
 }
 
