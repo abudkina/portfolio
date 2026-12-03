@@ -1754,6 +1754,11 @@ h4 {
   gap: 1rem;
 }
 
+/* Секция «остальные продукты экосистемы»: полные кейсы вместо мини-карточек */
+.ecosystem-projects {
+  margin-top: clamp(1rem, 2.5vw, 1.8rem);
+}
+
 .mini-card {
   display: flex;
   flex-direction: column;
