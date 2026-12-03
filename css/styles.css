@@ -2660,33 +2660,7 @@ body.lightbox-open {
 }
 
 
-/* Крупная визуальная карточка: галерея поднимается наверх и становится больше */
-.project--visual {
-  display: flex;
-  flex-direction: column;
-}
-
-.project--visual .project-top {
-  order: 1;
-}
-
-.project--visual .shot-gallery {
-  order: 2;
-  margin: 0 0 1.5rem;
-}
-
-.project--visual .project-grid {
-  order: 3;
-}
-
-.project--visual .case-row {
-  order: 4;
-}
-
-.project--visual .my-role {
-  order: 5;
-}
-
+/* Визуальные карточки: галерея крупнее */
 .project--visual .shot-gallery .shot:first-child {
   flex: 0 0 clamp(260px, 46%, 520px);
 }
@@ -2721,6 +2695,207 @@ body.lightbox-open {
 
   .project--visual .shot-gallery .shot img {
     height: 160px;
+  }
+}
+
+
+/* ———————————————————————————————————————————————
+   Компактная карточка кейса: ценность и характеристики сверху,
+   инженерия — в раскрывающемся блоке
+   ——————————————————————————————————————————————— */
+
+.card-head {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: clamp(1.2rem, 3vw, 2.4rem);
+  align-items: start;
+  margin-bottom: 1.2rem;
+}
+
+.card-head-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.card-head .project-meta {
+  margin: 0;
+}
+
+.card-head h2 {
+  margin: 0;
+  font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+}
+
+.card-value {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 1.9vw, 1.3rem);
+  line-height: 1.35;
+  color: var(--ink);
+  max-width: 34ch;
+}
+
+.card-cta {
+  margin-top: 0.6rem;
+}
+
+.card-cta p {
+  margin: 0;
+}
+
+.card-points {
+  display: grid;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.1rem 0 0;
+}
+
+.card-points li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.94rem;
+  color: var(--ink-soft);
+}
+
+.card-points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.36rem;
+  height: 0.36rem;
+  border-radius: 2px;
+  background: var(--project-accent, var(--accent));
+}
+
+/* Компактные технические характеристики */
+.card-specs {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 1.3rem;
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.card-specs .case-stats {
+  margin: 0;
+}
+
+.card-spec-row {
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  gap: 0.4rem 0.8rem;
+  align-items: baseline;
+}
+
+.card-spec-row > p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.card-spec-label {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card-specs .stack li {
+  font-size: 0.8rem;
+}
+
+/* Галерея в потоке карточки */
+.project .shot-gallery {
+  margin: 0 0 1.3rem;
+}
+
+/* Раскрывающийся блок с инженерией */
+.card-more {
+  border-top: 1px solid var(--line);
+  padding-top: 0.9rem;
+}
+
+.card-more > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.9rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+  padding: 0.15rem 0;
+}
+
+.card-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.card-more > summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--project-accent, var(--accent));
+  transition: transform 0.25s var(--ease);
+}
+
+.card-more[open] > summary::after {
+  transform: rotate(45deg);
+}
+
+.card-more > summary em {
+  font-style: normal;
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.card-more > summary:hover {
+  color: var(--accent-3);
+}
+
+.card-more-body {
+  display: grid;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.card-more-body .project-concept {
+  margin: 0;
+}
+
+.card-more-body .case-row,
+.card-more-body .my-role,
+.card-more-body .feature-callout {
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .card-head {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card-value {
+    max-width: 46ch;
+  }
+}
+
+@media (max-width: 720px) {
+  .card-spec-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
   }
 }
 
