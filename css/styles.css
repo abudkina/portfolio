@@ -3127,10 +3127,10 @@ body.lightbox-open {
   margin: 0.15rem auto 0.35rem;
   border-radius: 50%;
   background: conic-gradient(
-    #815cff 0 61.5%,
-    #377dff 61.5% 76.9%,
-    #47dcc5 76.9% 92.3%,
-    #ff7ad9 92.3% 100%
+    #815cff 0 66.7%,
+    #377dff 66.7% 75%,
+    #47dcc5 75% 91.7%,
+    #ff7ad9 91.7% 100%
   );
 }
 
