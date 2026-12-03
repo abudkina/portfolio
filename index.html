@@ -120,7 +120,7 @@
         <p class="filter-status" id="apps-filter-status" aria-live="polite">Все проекты · 13 продуктов</p>
 
         <section id="flagships" data-filter-section aria-label="Флагманские продукты">
-          <article id="govoriai" class="project reveal" data-cats="ai saas edtech mobile" style="--project-accent: #815cff">
+          <article id="govoriai" class="project project--visual reveal" data-cats="ai saas edtech mobile" style="--project-accent: #815cff">
             <div class="project-top">
               <div class="project-meta"><span class="project-index">01 / AI · EdTech</span><span class="badge-live">Работает</span><a class="project-link" href="https://govori-ai.ru" target="_blank" rel="noopener">govori-ai.ru ↗</a></div>
               <h2>GovoriAI</h2>
@@ -200,7 +200,18 @@
               <figure class="shot"><img src="images/apps/dreamsflow/thumbs/01-tests.webp" data-full="images/apps/dreamsflow/01-tests.png" alt="DreamsFlow: тесты самопознания" width="1024" height="625" loading="lazy" /><figcaption>Тесты по сферам жизни</figcaption></figure>
             </div>
           </article>
-          <article id="astronumer" class="project reveal" data-cats="ai saas mobile" style="--project-accent: #377dff">
+          <aside class="band reveal" style="--band-accent: #815cff" aria-label="Инженерная глубина">
+            <p class="band-eyebrow">Инженерная глубина</p>
+            <h2 class="band-title">AI опирается на расчёты, а не на догадки</h2>
+            <p class="band-text">В GovoriAI диалог проверяет ошибки и ведёт профиль слабых мест. В AstroNumer интерпретация строится поверх результатов расчётных движков и RAG-поиска по базе знаний. В MyNutri рацион считается по медицинским правилам, а не «на глаз». Модель здесь — слой поверх данных, а не источник истины.</p>
+            <ul class="band-metrics">
+              <li><strong>100</strong><span>методологий расчётов в AstroNumer</span></li>
+              <li><strong>RAG · FAISS</strong><span>ответы со ссылкой на расчёт</span></li>
+              <li><strong>9</strong><span>продуктов с приёмом платежей</span></li>
+            </ul>
+          </aside>
+
+          <article id="astronumer" class="project project--visual project--tint reveal" data-cats="ai saas mobile" style="--project-accent: #377dff">
             <div class="project-top">
               <div class="project-meta"><span class="project-index">03 / AI · Data · RAG</span><span class="badge-live">Работает</span><a class="project-link" href="https://astro-numer.ru" target="_blank" rel="noopener">astro-numer.ru ↗</a></div>
               <h2>AstroNumer</h2>
@@ -282,7 +293,7 @@
               <figure class="shot"><img src="images/apps/skillsexpert/thumbs/03-progress.webp" data-full="images/apps/skillsexpert/03-progress.png" alt="SkillsExpert: прогресс по темам" width="1024" height="564" loading="lazy" /><figcaption>Прогресс по модулям</figcaption></figure>
             </div>
           </article>
-          <article id="mynutri" class="project reveal" data-cats="ai saas health mobile" style="--project-accent: #47dcc5">
+          <article id="mynutri" class="project project--visual reveal" data-cats="ai saas health mobile" style="--project-accent: #47dcc5">
             <div class="project-top">
               <div class="project-meta"><span class="project-index">05 / HealthTech · AI</span><span class="badge-live">Работает</span><a class="project-link" href="https://my-nutri.ru" target="_blank" rel="noopener">my-nutri.ru ↗</a></div>
               <h2>MyNutri</h2>
@@ -324,7 +335,7 @@
               <figure class="shot"><img src="images/apps/mynutri/thumbs/09-knowledge.webp" data-full="images/apps/mynutri/09-knowledge.png" alt="MyNutri: персональные знания" width="1024" height="574" loading="lazy" /><figcaption>Персональные знания и анализы</figcaption></figure>
             </div>
           </article>
-          <article id="fixiki" class="project reveal" data-cats="edtech" style="--project-accent: #f0abfc">
+          <article id="fixiki" class="project project--tint reveal" data-cats="edtech" style="--project-accent: #f0abfc">
             <div class="project-top">
               <div class="project-meta"><span class="project-index">06 / EdTech · Kids</span><span class="mini-note">Демо по запросу</span></div>
               <h2>Фиксики</h2>
@@ -359,6 +370,16 @@
             </div>
             <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept & learning loop</li><li>Game mechanics</li><li>Backend & frontend</li><li>Adaptive exercises</li><li>Parent dashboard</li><li>Testing & implementation</li></ul></div>
           </article>
+          <aside class="band reveal" style="--band-accent: #47dcc5" aria-label="Масштаб экосистемы">
+            <p class="band-eyebrow">Масштаб</p>
+            <h2 class="band-title">Один разработчик: от расчётного ядра до релиза в магазине</h2>
+            <p class="band-text">Это не макеты: у продуктов выше есть база данных, авторизация, биллинг и мобильные сборки. Ниже — остальная экосистема: коммерческие сервисы, внутренние инструменты и автоматизация.</p>
+            <ul class="band-metrics">
+              <li><strong>13</strong><span>продуктов с работающей логикой</span></li>
+              <li><strong>7</strong><span>Android-приложений (TWA и Capacitor)</span></li>
+              <li><strong>36</strong><span>открытых веб-сервисов</span></li>
+            </ul>
+          </aside>
         </section>
 
         <section class="more-products" data-filter-section aria-labelledby="more-products-heading">
@@ -470,7 +491,7 @@
             <div class="my-role"><strong>Мой вклад</strong><ul><li>Product concept</li><li>Frontend & game logic</li><li>Serverless API</li><li>TTS-интеграция</li><li>Контентная модель</li><li>Деплой</li></ul></div>
           </article>
 
-          <article id="socialcross" class="project reveal" data-cats="saas automation" style="--project-accent: #ff7ad9">
+          <article id="socialcross" class="project project--tint reveal" data-cats="saas automation" style="--project-accent: #ff7ad9">
             <div class="project-top">
               <div class="project-meta"><span class="project-index">10 / Automation · 8 каналов</span><span class="badge-live">Внутренний продукт</span><a class="project-link" href="https://t.me/glash23" target="_blank" rel="noopener">по запросу ↗</a></div>
               <h2>SocialCross</h2>

@@ -2574,3 +2574,153 @@ body.lightbox-open {
   }
 }
 
+
+/* ———————————————————————————————————————————————
+   Ритм страницы: крупные визуальные композиции, текст, цветные секции
+   ——————————————————————————————————————————————— */
+
+/* Цветная полоса-акцент между группами кейсов */
+.band {
+  position: relative;
+  margin: clamp(1.8rem, 3.6vw, 3rem) 0;
+  padding: clamp(1.7rem, 3.6vw, 2.8rem);
+  border-radius: calc(var(--radius) + 8px);
+  border: 1px solid color-mix(in srgb, var(--band-accent, var(--accent)) 45%, transparent);
+  background:
+    radial-gradient(ellipse 60% 90% at 2% 0%, color-mix(in srgb, var(--band-accent, var(--accent)) 30%, transparent), transparent 62%),
+    radial-gradient(ellipse 55% 80% at 100% 100%, color-mix(in srgb, var(--band-accent, var(--accent)) 16%, transparent), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
+  overflow: hidden;
+}
+
+.band::before {
+  content: "";
+  position: absolute;
+  inset: -45% 50% 55% -12%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--band-accent, var(--accent)) 30%, transparent), transparent 70%);
+  filter: blur(34px);
+  pointer-events: none;
+}
+
+.band > * {
+  position: relative;
+}
+
+.band-eyebrow {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--band-accent, var(--accent)) 72%, #fff);
+}
+
+.band-title {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.45rem, 3.2vw, 2.35rem);
+  max-width: 32ch;
+}
+
+.band-text {
+  margin: 0 0 1.4rem;
+  color: var(--ink-soft);
+  max-width: 74ch;
+}
+
+.band-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.band-metrics li {
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid color-mix(in srgb, var(--band-accent, var(--accent)) 30%, transparent);
+  background: rgba(9, 11, 20, 0.38);
+}
+
+.band-metrics strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 3vw, 2.05rem);
+  line-height: 1.05;
+  color: #fff;
+}
+
+.band-metrics span {
+  display: block;
+  margin-top: 0.28rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+
+/* Крупная визуальная карточка: галерея поднимается наверх и становится больше */
+.project--visual {
+  display: flex;
+  flex-direction: column;
+}
+
+.project--visual .project-top {
+  order: 1;
+}
+
+.project--visual .shot-gallery {
+  order: 2;
+  margin: 0 0 1.5rem;
+}
+
+.project--visual .project-grid {
+  order: 3;
+}
+
+.project--visual .case-row {
+  order: 4;
+}
+
+.project--visual .my-role {
+  order: 5;
+}
+
+.project--visual .shot-gallery .shot:first-child {
+  flex: 0 0 clamp(260px, 46%, 520px);
+}
+
+.project--visual .shot-gallery .shot img {
+  height: clamp(150px, 17vw, 230px);
+}
+
+/* Карточка-акцент с цветным фоном */
+.project--tint {
+  border-color: color-mix(in srgb, var(--project-accent) 32%, var(--line));
+  background:
+    radial-gradient(ellipse 62% 72% at 6% 0%, color-mix(in srgb, var(--project-accent) 22%, transparent), transparent 62%),
+    radial-gradient(ellipse 52% 62% at 96% 100%, color-mix(in srgb, var(--project-accent) 12%, transparent), transparent 60%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
+}
+
+@media (max-width: 900px) {
+  .band-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .band-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .project--visual .shot-gallery .shot:first-child {
+    flex: 0 0 82%;
+  }
+
+  .project--visual .shot-gallery .shot img {
+    height: 160px;
+  }
+}
+
