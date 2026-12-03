@@ -1,7 +1,7 @@
 {
-  "name": "BAA — портфолио",
+  "name": "Будкина Анна (BAA) — портфолио",
   "short_name": "BAA",
-  "description": "Портфолио AI-продуктов и веб-приложений BAA",
+  "description": "Портфолио AI-продуктов и веб-приложений Будкиной Анны (BAA)",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
